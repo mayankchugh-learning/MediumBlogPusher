@@ -2,8 +2,10 @@
 title: "What actually turns a chatbot into an AI agent?"
 source_video: https://www.youtube.com/watch?v=QPIXCqYOm3I
 blog_draft: medium-documentation/blogs/2026-12-07-ai-agents-tool-calling-langchain-llamaparse-docling.md
+medium_post: https://medium.com/@mayankchugh.jobathk/what-actually-turns-a-chatbot-into-an-ai-agent-a4e8d8c3f51b
+medium_published: 2026-12-10
 written: 2026-12-10
-status: draft (not posted)
+status: ready to post on LinkedIn (Medium link added)
 ---
 
 A chatbot answers from what it already knows. An agent goes and finds out.
@@ -21,6 +23,6 @@ That was the core of Week 7 of AI Pioneers, where we built agents with tool call
 The honest lesson: a model that worked two weeks earlier failed during the live session. Pin your versions and re-test before every demo.
 
 🎥 Full 52-minute session: https://www.youtube.com/watch?v=QPIXCqYOm3I
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/what-actually-turns-a-chatbot-into-an-ai-agent-a4e8d8c3f51b
 
 #AIAgents #LangChain #RAG #GenerativeAI #AIEngineering
