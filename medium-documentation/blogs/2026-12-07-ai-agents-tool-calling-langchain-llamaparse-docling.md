@@ -23,6 +23,20 @@ A chatbot sends your prompt to the LLM and returns whatever comes back. An agent
 
 You have already seen this loop if you use ChatGPT or Claude in "thinking" mode. You watch it plan, search, extract and compile, step by step. That is agent behaviour, not a single model call.
 
+*Diagram 1: the agent loop (plan, act, observe) with stop conditions. On Medium this is a rendered PNG; the Mermaid source is below.*
+
+```mermaid
+flowchart LR
+    U([User request]) --> P
+    subgraph LOOP["Agent loop · stop conditions: max steps, time, tokens"]
+        P["Plan<br/>LLM decides next step"] --> A["Act<br/>call a tool"]
+        A <--> T[("Tools<br/>API · search · DB")]
+        A --> O["Observe<br/>read the tool result"]
+        O -- "not done" --> P
+    end
+    P -- "enough info" --> F([Final answer])
+```
+
 One distinction I keep coming back to: **an agent is not the same as agentic AI.** An agent is one model with tools and a loop. Agentic AI is when multiple agents work together as a team, with each one handling part of the problem.
 
 ## Failure modes you have to design for
@@ -127,11 +141,42 @@ print(final.content)
 
 Because get_weather is decorated with @tool, invoking it with a tool call returns a ToolMessage that slots straight back into the conversation. That is plan → act → observe in a dozen lines.
 
+*Diagram 2: the message flow in a manual tool-calling loop with bind_tools. On Medium this is a rendered PNG; the Mermaid source is below.*
+
+```mermaid
+sequenceDiagram
+    participant C as Your code
+    participant L as LLM with bind_tools
+    participant T as get_weather tool
+    Note over C,L: Plan
+    C->>L: HumanMessage: What is the weather in Boston?
+    L-->>C: AIMessage with tool_calls: get_weather(city="Boston")
+    Note over C,T: Act
+    C->>T: get_weather.invoke(tool_call)
+    T-->>C: ToolMessage: It's always sunny in Boston!
+    Note over C,L: Observe
+    C->>L: invoke(messages + ToolMessage)
+    L-->>C: AIMessage: final answer
+```
+
 ## Parsing comes before chunking: LlamaParse vs Docling
 
 Before any agent can answer from your documents, the documents have to be readable. The full RAG ingestion path is:
 
 **parse → chunk → embed → vector store → retrieve**
+
+*Diagram 3: the RAG ingestion pipeline, from messy documents to retrieval. On Medium this is a rendered PNG; the Mermaid source is below.*
+
+```mermaid
+flowchart TD
+    D["Messy documents<br/>PDFs · scans · CSV/Excel"] --> LP["LlamaParse<br/>hosted · API key"]
+    D --> DL["Docling (IBM)<br/>open source · local"]
+    LP --> C["Chunk<br/>image = one chunk"]
+    DL --> C
+    C --> E["Embed<br/>chunks to vectors"]
+    E --> V[("Vector store<br/>+ file · page · type")]
+    V --> R["Retrieve<br/>answer with sources"]
+```
 
 Most tutorials start at chunking. Real enterprise documents do not cooperate: scanned receipts, PDFs with tables and images, heat-map charts, CSV and Excel files. Our sample set in the lab had all of these on purpose.
 
