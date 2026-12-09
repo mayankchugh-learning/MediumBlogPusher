@@ -22,7 +22,7 @@ That was the core of Week 7 of AI Pioneers, where we built agents with tool call
 
 The honest lesson: a model that worked two weeks earlier failed during the live session. Pin your versions and re-test before every demo.
 
-🎥 Full 52-minute session: https://www.youtube.com/watch?v=QPIXCqYOm3I
 📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/what-actually-turns-a-chatbot-into-an-ai-agent-a4e8d8c3f51b
+🎥 Full 52-minute session: https://www.youtube.com/watch?v=QPIXCqYOm3I
 
 #AIAgents #LangChain #RAG #GenerativeAI #AIEngineering
