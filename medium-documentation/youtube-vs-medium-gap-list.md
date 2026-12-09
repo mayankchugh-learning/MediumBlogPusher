@@ -45,7 +45,7 @@ Tracking columns: enter the date each stage is done (YYYY-MM-DD). **Created** = 
 
 | # | YouTube published | Video | Category | Priority | Blog status | Created | Reviewed | Updated | Finalising |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-07 | [AI Agents & Tool Calling with LangChain + LlamaParse vs Docling (AI Pioneers Week 7)](https://www.youtube.com/watch?v=QPIXCqYOm3I) | Agents | P1 | To do |  |  |  |  |
+| 1 | 2026-12-07 | [AI Agents & Tool Calling with LangChain + LlamaParse vs Docling (AI Pioneers Week 7)](https://www.youtube.com/watch?v=QPIXCqYOm3I) | Agents | P1 | Ready to publish — [draft](blogs/2026-12-07-ai-agents-tool-calling-langchain-llamaparse-docling.md) · [LinkedIn](linkedin/2026-12-07-ai-agents-tool-calling-langchain-llamaparse-docling.md) | 2026-12-10 | 2026-12-10 | 2026-12-10 | 2026-12-10 |
 | 2 | 2026-12-02 | [Vetter AI Explained: Procurement Agents, RAG & Hash-Chained Audit Trail (Ep 1)](https://www.youtube.com/watch?v=zcZbEMj2aPA) | Agents | P1 | To do |  |  |  |  |
 | 3 | 2026-11-29 | [Advanced RAG: Re-ranking, Hybrid Search (BM25 + RRF), HyDE & Golden Sets (Week 6)](https://www.youtube.com/watch?v=XHaHlBiAVtc) | Advanced RAG | P1 | To do |  |  |  |  |
 | 4 | 2026-11-25 | [Parent Document Retriever in LangChain (Advanced RAG Ep 7)](https://www.youtube.com/watch?v=RHAScNw4JxA) | Advanced RAG | P1 | To do |  |  |  |  |
