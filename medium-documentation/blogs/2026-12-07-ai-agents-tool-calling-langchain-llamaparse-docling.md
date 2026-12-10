@@ -4,7 +4,10 @@ subtitle: "Notes from AI Pioneers Week 7: the plan-act-observe loop, the failure
 tags: [AI Agents, LangChain, RAG, LLM, Python]
 youtube: https://www.youtube.com/watch?v=QPIXCqYOm3I
 video_date: 2026-12-07
-series: AI Pioneers — Cohort 1, Week 7
+series: "AI Pioneers, Cohort 1, Week 7"
+status: published
+medium_post: https://medium.com/@mayankchugh.jobathk/what-actually-turns-a-chatbot-into-an-ai-agent-a4e8d8c3f51b
+medium_published: 2026-12-10
 ---
 
 # What Actually Turns a Chatbot into an AI Agent?
