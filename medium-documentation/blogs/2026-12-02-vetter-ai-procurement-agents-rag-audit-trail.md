@@ -5,6 +5,18 @@ tags: [AI Agents, RAG, Google Cloud, FastAPI, AI Governance]
 youtube: https://www.youtube.com/watch?v=zcZbEMj2aPA
 video_date: 2026-12-02
 series: Vetter AI — Episode 1 (architecture and design)
+medium:
+  status: draft saved, not published
+  draft_url: https://medium.com/p/45c4683ae2b8/edit
+  draft_saved: 2026-12-11
+  preview_title: "Three AI Agents Rejected This Purchase in Under a Minute — and the System Can Prove It"
+  preview_subtitle: "Inside Vetter AI: parallel procurement agents, RAG with page citations, background ingestion and a SHA-256 hash-chained audit trail"
+  topics: [AI Agents, RAG, Google Cloud Platform, FastAPI, AI Governance]
+  preview_image: "None yet. Add the rendered One container, four layers diagram as the first image; Medium uses the first image as the preview."
+  publication: none
+  notify_subscribers: true
+  medium_post: ""
+  medium_published: ""
 ---
 
 # Three AI Agents Rejected This Purchase in Under a Minute — and the System Can Prove It
