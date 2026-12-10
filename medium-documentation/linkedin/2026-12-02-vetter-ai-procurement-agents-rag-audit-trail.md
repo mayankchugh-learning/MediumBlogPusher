@@ -22,7 +22,7 @@ That's Vetter AI, the procurement audit system I break down in a new series. My 
 
 The honest trade-off: the hash chain is tamper-evident, not tamper-proof. And two tools still rely on Gemini estimates, so the rule is simple: the model never approves on a guess. Any doubt becomes a hold.
 
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/three-ai-agents-rejected-this-purchase-in-under-a-minute-and-the-system-can-prove-it-45c4683ae2b8
 🎥 Full session: https://www.youtube.com/watch?v=zcZbEMj2aPA
 
 #AIAgents #RAG #GoogleCloud #AIGovernance #Procurement
