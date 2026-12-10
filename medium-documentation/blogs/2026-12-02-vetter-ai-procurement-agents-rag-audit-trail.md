@@ -5,9 +5,11 @@ tags: [AI Agents, RAG, Google Cloud Platform, FastAPI, AI Governance]
 youtube: https://www.youtube.com/watch?v=zcZbEMj2aPA
 video_date: 2026-12-02
 series: "Vetter AI, Episode 1"
-status: draft
+status: published
 medium_draft: https://medium.com/p/45c4683ae2b8/edit
 medium_draft_saved: 2026-12-11
+medium_post: https://medium.com/@mayankchugh.jobathk/three-ai-agents-rejected-this-purchase-in-under-a-minute-and-the-system-can-prove-it-45c4683ae2b8
+medium_published: 2026-12-11
 preview_image: "TODO: add architecture diagram"
 ---
 
