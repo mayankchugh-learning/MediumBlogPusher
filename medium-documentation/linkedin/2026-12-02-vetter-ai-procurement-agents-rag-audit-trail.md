@@ -3,7 +3,10 @@ title: "Three AI agents rejected this purchase in under a minute"
 source_video: https://www.youtube.com/watch?v=zcZbEMj2aPA
 blog_draft: medium-documentation/blogs/2026-12-02-vetter-ai-procurement-agents-rag-audit-trail.md
 written: 2026-12-10
-status: waiting for Medium link
+status: posted on LinkedIn
+linkedin_posted: 2026-12-11
+medium_post: https://medium.com/@mayankchugh.jobathk/three-ai-agents-rejected-this-purchase-in-under-a-minute-and-the-system-can-prove-it-45c4683ae2b8
+medium_published: 2026-12-11
 ---
 
 Three AI agents rejected this purchase in under a minute. The interesting part is that I can prove who asked, which model decided, and that nobody changed the verdict afterwards.
