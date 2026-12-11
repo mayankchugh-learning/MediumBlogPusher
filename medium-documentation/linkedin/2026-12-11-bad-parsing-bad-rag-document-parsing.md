@@ -3,7 +3,10 @@ title: "Bad Parsing = Bad RAG: five ways to turn messy documents into RAG-ready 
 source_video: https://www.youtube.com/watch?v=TzT9xQQU5EE
 blog_draft: medium-documentation/blogs/2026-12-11-bad-parsing-bad-rag-document-parsing.md
 written: 2026-12-11
-status: waiting for Medium link
+status: posted on LinkedIn
+linkedin_posted: 2026-12-11
+medium_post: https://medium.com/@mayankchugh.jobathk/bad-parsing-bad-rag-five-ways-to-turn-messy-documents-into-rag-ready-data-e1310e73c555
+medium_published: 2026-12-11
 ---
 
 Your RAG system may not have an LLM problem. It may have a parsing problem.
