@@ -5,9 +5,11 @@ tags: [RAG, LangChain, Generative AI, Python, Artificial Intelligence]
 youtube: https://www.youtube.com/watch?v=TzT9xQQU5EE
 video_date: 2026-12-11
 series: "Data Parsing for RAG, Topic 20"
-status: draft
+status: published
 medium_draft: https://medium.com/p/e1310e73c555/edit
 medium_draft_saved: 2026-12-11
+medium_post: https://medium.com/@mayankchugh.jobathk/bad-parsing-bad-rag-five-ways-to-turn-messy-documents-into-rag-ready-data-e1310e73c555
+medium_published: 2026-12-11
 preview_image: "TODO: add the RAG two-loops diagram"
 ---
 
