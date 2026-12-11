@@ -22,7 +22,7 @@ The honest trade-off: the further down the ladder you go, the more you pay. Docl
 
 How do you pick a parser in your RAG pipelines today?
 
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/bad-parsing-bad-rag-five-ways-to-turn-messy-documents-into-rag-ready-data-e1310e73c555
 🎥 Full session: https://www.youtube.com/watch?v=TzT9xQQU5EE
 
 #RAG #GenerativeAI #LangChain #Docling #AIEngineering
