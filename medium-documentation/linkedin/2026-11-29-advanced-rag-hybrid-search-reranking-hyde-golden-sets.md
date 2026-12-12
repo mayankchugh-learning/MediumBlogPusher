@@ -3,7 +3,10 @@ title: "Basic RAG answers. Advanced RAG earns trust."
 source_video: https://www.youtube.com/watch?v=XHaHlBiAVtc
 blog_draft: medium-documentation/blogs/2026-11-29-advanced-rag-hybrid-search-reranking-hyde-golden-sets.md
 written: 2026-12-12
-status: waiting for Medium link
+status: posted on LinkedIn
+linkedin_posted: 2026-12-12
+medium_post: https://medium.com/@mayankchugh.jobathk/advanced-rag-hybrid-search-re-ranking-hyde-and-the-golden-set-you-need-before-shipping-19bd0859bc81
+medium_published: 2026-12-12
 ---
 
 Your RAG demo answered the question. Was it the right answer, and can you prove it?
@@ -22,7 +25,7 @@ Add one technique, measure it, then decide whether it stays.
 
 Which of these actually improved your RAG system, and how did you measure it?
 
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/advanced-rag-hybrid-search-re-ranking-hyde-and-the-golden-set-you-need-before-shipping-19bd0859bc81
 🎥 Full session: https://www.youtube.com/watch?v=XHaHlBiAVtc
 
 #RAG #GenerativeAI #LangChain #AIEngineering
