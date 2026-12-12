@@ -5,10 +5,12 @@ tags: [Retrieval Augmented Gen, LangChain, Generative AI, LLM, AI Engineering]
 youtube: https://www.youtube.com/watch?v=XHaHlBiAVtc
 video_date: 2026-11-29
 series: "AI Pioneers Cohort 1, Week 6"
-status: draft
+status: published
 medium_draft: https://medium.com/p/19bd0859bc81/edit
 medium_draft_saved: 2026-12-12
-preview_image: "TODO: add hybrid search and re-ranking pipeline diagram"
+medium_post: https://medium.com/@mayankchugh.jobathk/advanced-rag-hybrid-search-re-ranking-hyde-and-the-golden-set-you-need-before-shipping-19bd0859bc81
+medium_published: 2026-12-12
+preview_image: "hybrid search and re-ranking pipeline diagram"
 ---
 
 # Advanced RAG: Hybrid Search, Re-ranking, HyDE and the Golden Set You Need Before Shipping
