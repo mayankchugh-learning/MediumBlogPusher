@@ -9,14 +9,16 @@ Purpose: find GitHub repos created in 2026 that have no Medium blog and no YouTu
 
 ## Focus now
 
-1. **AgenticAI_ProjectWith_MCP** (the Vetter AI project). A Medium post and a video already cover its core (three specialist agents plus a CFO memo, RAG over policy PDFs). Open question: which follow-up angle gets a new post (for example the MCP side, deployment, or the FastAPI/React structure). To be confirmed after reading the repo.
+No repo is approved yet. Mayank confirms each repo before any work starts (Decision cell must start with "Approved").
+
+AgenticAI_ProjectWith_MCP (the Vetter AI project) was dropped from this queue on 2026-12-14: its blog and video already exist, and any further Vetter AI blog comes from the daily YouTube-to-Medium sync task.
 
 ## All 2026 repos (49)
 
 | # | Created | Repo | Medium blog | YouTube video | Decision | Notes |
 |---|---|---|---|---|---|---|
 | 1 | 2026-11-15 | portable-ai-interview-coach | — | — | Skip: near-empty |  |
-| 2 | 2026-10-06 | AgenticAI_ProjectWith_MCP | Yes (2026-12-11) | Yes (Vetter AI Explained Ep 1) | **FOCUS FIRST** | Same project as Vetter AI. Core story already published. Next step: pick a follow-up angle (to confirm). |
+| 2 | 2026-10-06 | AgenticAI_ProjectWith_MCP | Yes (2026-12-11) | Yes (Vetter AI Explained Ep 1) | Skip: handled elsewhere | Dropped from this queue by Mayank on 2026-12-14. Medium post and video already exist; covered by the YouTube-to-Medium sync task. |
 | 3 | 2026-10-04 | MCP-in-Langchain | — | — | Candidate (later) | Top-10 shortlist, not started. |
 | 4 | 2026-09-19 | time-track-mcp-server-application | — | — | Candidate (later) | Top-10 shortlist, not started. |
 | 5 | 2026-08-28 | MCP-Indepts | — | — | Candidate (later) | Top-10 shortlist, not started. |
