@@ -22,7 +22,7 @@ The honest lesson: parent retrieval fixes context, not ranking. The wrong manual
 
 How do you stop your RAG system mixing up look-alike documents?
 
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/small-chunks-found-the-wrong-cargo-door-fixing-rag-with-a-parent-document-retriever-a439acd22dcf
 🎥 Full session: https://www.youtube.com/watch?v=RHAScNw4JxA
 
 #RAG #LangChain #GenAI #AIEngineering
