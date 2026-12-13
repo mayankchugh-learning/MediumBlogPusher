@@ -1,7 +1,7 @@
 # YouTube vs Medium — Content Gap List
 
 **Channel:** [@itaienthusiast](https://www.youtube.com/@itaienthusiast)
-**Reviewed:** 2026-12-12 — 96 long-form videos (Shorts and live streams not included) vs 20 published Medium posts
+**Reviewed:** 2026-12-13 — 96 long-form videos (Shorts and live streams not included) vs 20 published Medium posts
 **Method:** Title-based matching; "Partial" matches may not cover the full video. All tables are sorted by date, newest first.
 **Dates:** YouTube = publish date on the video page. Medium = "Published" date on the story (not the "Updated" date).
 
@@ -49,7 +49,7 @@ Tracking columns: enter the date each stage is done (YYYY-MM-DD). **Created** = 
 
 | # | YouTube published | Video | Category | Priority | Blog status | Created | Reviewed | Updated | Finalising |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-11-25 | [Parent Document Retriever in LangChain (Advanced RAG Ep 7)](https://www.youtube.com/watch?v=RHAScNw4JxA) | Advanced RAG | P1 | To do |  |  |  |  |
+| 1 | 2026-11-25 | [Parent Document Retriever in LangChain (Advanced RAG Ep 7)](https://www.youtube.com/watch?v=RHAScNw4JxA) | Advanced RAG | P1 | Ready to publish — [draft](blogs/2026-11-25-parent-document-retriever-langchain.md) · [LinkedIn](linkedin/2026-11-25-parent-document-retriever-langchain.md) · [Medium draft](https://medium.com/p/a439acd22dcf/edit) | 2026-12-13 | 2026-12-13 | 2026-12-13 | 2026-12-13 |
 | 2 | 2026-11-21 | [Embeddings & Vector Databases: ChromaDB, Semantic Search & Hugging Face (Week 4)](https://www.youtube.com/watch?v=xXcWe2V0sKw) | AI Pioneers | P1 | To do |  |  |  |  |
 | 3 | 2026-11-13 | [Self-Query Retrieval in LangChain — LLM Metadata Filters (Ep 6)](https://www.youtube.com/watch?v=Diw3eKOLEzg) | Advanced RAG | P1 | To do |  |  |  |  |
 | 4 | 2026-11-10 | [RAG Explained: 5 Chunking Strategies + Build a RAG Pipeline (Week 5)](https://www.youtube.com/watch?v=i_ePwtObIOk) | AI Pioneers | P1 | To do |  |  |  |  |
