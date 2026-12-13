@@ -3,7 +3,10 @@ title: "Right words, wrong door: parent document retrieval"
 source_video: https://www.youtube.com/watch?v=RHAScNw4JxA
 blog_draft: medium-documentation/blogs/2026-11-25-parent-document-retriever-langchain.md
 written: 2026-12-13
-status: waiting for Medium link
+status: posted on LinkedIn
+linkedin_posted: 2026-12-13
+medium_post: https://medium.com/@mayankchugh.jobathk/small-chunks-found-the-wrong-cargo-door-fixing-rag-with-a-parent-document-retriever-a439acd22dcf
+medium_published: 2026-12-13
 ---
 
 My RAG pipeline answered a torque question with confidence. It had read the manual for the wrong door.
