@@ -8,8 +8,9 @@
 ## Summary
 
 - 15 videos already have a matching Medium post (11 full, 4 partial).
-- 73 videos have no blog yet.
+- 27 videos (published in 2026) have no blog yet.
 - 8 videos are excluded as non-blog material (listed at the end).
+- 46 older videos (before 2026) are skipped by policy and listed in Section 4.
 - 6 Medium posts have no matching video.
 
 ## 1. Medium posts and their matching videos
@@ -77,52 +78,6 @@ Tracking columns: enter the date each stage is done (YYYY-MM-DD). **Created** = 
 | 25 | 2026-04-04 | [AI Engineer Interview Questions Part 2: LangGraph vs LangChain, CrewAI, RAG](https://www.youtube.com/watch?v=mFoEkOme_zk) | Career | P2 | To do |  |  |  |  |
 | 26 | 2026-04-01 | [RAG Interview Question Explained](https://www.youtube.com/watch?v=ChiNMM4RZZ4) | Career | P2 | To do |  |  |  |  |
 | 27 | 2026-03-26 | [End-to-End RAG Architecture using Azure OpenAI & AI Search in Microsoft Fabric](https://www.youtube.com/watch?v=vkxPBlzrgGU) | Fabric / Azure | P1 | To do |  |  |  |  |
-| 28 | 2024-06-27 | [Intelligent Image Captioning App with Audio Feedback](https://www.youtube.com/watch?v=DGIZMiqbQYU) | Gradio / HF | P3 | To do |  |  |  |  |
-| 29 | 2024-06-24 | [Inside Look RAG: LangChain, Anyscale, Gradio & ChromaDB on HF](https://www.youtube.com/watch?v=Lt_F4RHhvZE) | Gradio / HF | P3 | To do |  |  |  |  |
-| 30 | 2024-06-21 | [Intelligent Object Detector with Audio (Gradio + HF)](https://www.youtube.com/watch?v=zX0RZ087MVo) | Gradio / HF | P3 | To do |  |  |  |  |
-| 31 | 2024-06-18 | [Object Detector App with Gradio and Hugging Face](https://www.youtube.com/watch?v=LDtNdOiPktw) | Gradio / HF | P3 | To do |  |  |  |  |
-| 32 | 2024-06-14 | [QnA App from Text File (Gradio + HF)](https://www.youtube.com/watch?v=3Af4N40fTzs) | Gradio / HF | P3 | To do |  |  |  |  |
-| 33 | 2024-06-11 | [Multi-Language Translator App (Gradio + HF)](https://www.youtube.com/watch?v=FzXR7uQQpUw) | Gradio / HF | P3 | To do |  |  |  |  |
-| 34 | 2024-06-08 | [Build a Chatbot in 2 Lines (Gradio + Mistral-7B)](https://www.youtube.com/watch?v=rMsT2p81BKk) | Gradio / HF | P3 | To do |  |  |  |  |
-| 35 | 2024-06-07 | [Sentiment Analysis App (Gradio + HF)](https://www.youtube.com/watch?v=Pe9a-kntbVk) | Gradio / HF | P3 | To do |  |  |  |  |
-| 36 | 2024-06-04 | [Seamless Deployment with CrewAI and Streamlit](https://www.youtube.com/watch?v=9vrk3j77WrU) | Ollama / CrewAI | P2 | To do |  |  |  |  |
-| 37 | 2024-05-30 | [Build a YouTube Summarizer App (Gradio + HF)](https://www.youtube.com/watch?v=FJorlEh9fR8) | Gradio / HF | P3 | To do |  |  |  |  |
-| 38 | 2024-05-27 | [Text Summarization App (Gradio, HF + local)](https://www.youtube.com/watch?v=oqqS7_k2YR4) | Gradio / HF | P3 | To do |  |  |  |  |
-| 39 | 2024-05-20 | [Securely Hide Passwords and API Keys in Streamlit](https://www.youtube.com/watch?v=4QUYjiiqDwY) | Ollama / CrewAI / tools | P2 | To do |  |  |  |  |
-| 40 | 2024-05-20 | [Insurance Charges: Pickle, Batch Processing, Inference (Colab, HF, Gradio)](https://www.youtube.com/watch?v=7XFcvS3lII8) | Gradio / HF | P3 | To do |  |  |  |  |
-| 41 | 2024-05-20 | [What to Do When Your OpenAI Key Expires — Ollama](https://www.youtube.com/watch?v=V_SZPnhQSYY) | Ollama / CrewAI | P2 | To do |  |  |  |  |
-| 42 | 2024-05-20 | [Eraser.io: System Design Diagram Generation](https://www.youtube.com/watch?v=Zvjs975eYbA) | Tools & diagrams | P3 | To do |  |  |  |  |
-| 43 | 2024-05-20 | [Downloading Hugging Face Models for Your Research](https://www.youtube.com/watch?v=2JXjhBPWXV8) | Gradio / HF | P3 | To do |  |  |  |  |
-| 44 | 2024-05-18 | [US Visa ML Project: Docker Container & Image Generation](https://www.youtube.com/watch?v=iUDFlnuMA_0) | MLOps / cloud | P2 | To do |  |  |  |  |
-| 45 | 2024-05-16 | [Installing and Exploring OpenWebUI for Ollama](https://www.youtube.com/watch?v=L7TRnrRTqdo) | Ollama / CrewAI | P2 | To do |  |  |  |  |
-| 46 | 2024-05-15 | [Gradio Tutorial: Hello Implementation on Google Colab](https://www.youtube.com/watch?v=0vK7AwUpRvY) | Gradio / HF | P3 | To do |  |  |  |  |
-| 47 | 2024-05-10 | [Mastering Hugging Face: Profiles, Models, Datasets, Spaces](https://www.youtube.com/watch?v=ORYxbIPRsYM) | Gradio / HF | P3 | To do |  |  |  |  |
-| 48 | 2024-05-10 | [Dockerizing Your ML Model: Download, Run, Validate Locally](https://www.youtube.com/watch?v=iEyi76CGfEE) | MLOps / cloud | P2 | To do |  |  |  |  |
-| 49 | 2024-05-09 | [Generating Ollama with Hugging Face Models](https://www.youtube.com/watch?v=A1FGmSqFjQE) | Ollama / CrewAI | P2 | To do |  |  |  |  |
-| 50 | 2024-05-09 | [OllamaBrainTweak: Mastering Model Behaviour](https://www.youtube.com/watch?v=6wY7FFkZkKY) | Ollama / CrewAI | P2 | To do |  |  |  |  |
-| 51 | 2024-05-01 | [Trip Advisor: CrewAI on Lightning AI GPU, Ollama Mistral & LangChain (Part 1)](https://www.youtube.com/watch?v=uyaBoviBNtI) | Ollama / CrewAI | P2 | To do |  |  |  |  |
-| 52 | 2024-04-29 | [Faster Dependency Installs with Python Poetry](https://www.youtube.com/watch?v=846ZSDXNnU0) | Python & setup | P2 | To do |  |  |  |  |
-| 53 | 2024-04-29 | [Run Python 24/7 Free with Lightning AI](https://www.youtube.com/watch?v=uM29F-8FcJA) | Python & setup | P2 | To do |  |  |  |  |
-| 54 | 2024-04-25 | [Streamlit + OpenAI on Google Colab](https://www.youtube.com/watch?v=x4As_BkAQYE) | Ollama / CrewAI / tools | P2 | To do |  |  |  |  |
-| 55 | 2024-04-25 | [Building Your Portfolio Website with GitHub Pages](https://www.youtube.com/watch?v=y72UD1gbHQs) | Python & setup | P2 | To do |  |  |  |  |
-| 56 | 2024-04-19 | [Understanding GitHub Code as Animation using Draw.io Mermaid](https://www.youtube.com/watch?v=phItpLleyYQ) | Tools & diagrams | P3 | To do |  |  |  |  |
-| 57 | 2024-04-15 | [ISD Deployment on AWS EC2](https://www.youtube.com/watch?v=fL1Zdcso5mQ) | MLOps / cloud | P2 | To do |  |  |  |  |
-| 58 | 2024-04-15 | [ISD: Fixed Deployment Issues on Docker](https://www.youtube.com/watch?v=pZEuDcqFRbU) | MLOps / cloud | P2 | To do |  |  |  |  |
-| 59 | 2024-04-12 | [Elevate Your GitHub Profile](https://www.youtube.com/watch?v=aXpeHjfR7M4) | Python & setup | P2 | To do |  |  |  |  |
-| 60 | 2024-04-09 | [Improve Coding Productivity with GitHub Copilot (free)](https://www.youtube.com/watch?v=GMJdtfG8DZU) | Python & setup | P2 | To do |  |  |  |  |
-| 61 | 2024-04-09 | [Create Animations using PowerPoint (GIF export)](https://www.youtube.com/watch?v=WHO_aMZ_Cvg) | Tools & diagrams | P3 | To do |  |  |  |  |
-| 62 | 2024-04-02 | [Mastering PowerPoint: Animation Demonstration](https://www.youtube.com/watch?v=JwiPw7HeVpM) | Tools & diagrams | P3 | To do |  |  |  |  |
-| 63 | 2024-03-27 | [Mastering Draw.io in 30 Minutes](https://www.youtube.com/watch?v=9jCEGI5SkHM) | Tools & diagrams | P3 | To do |  |  |  |  |
-| 64 | 2024-03-21 | [Deep Learning Deployment on AWS: Chest Disease Classification](https://www.youtube.com/watch?v=VKRxq0-pYCw) | MLOps / cloud | P2 | To do |  |  |  |  |
-| 65 | 2024-03-19 | [Deep Learning: Chest Disease Classification from CT Scans](https://www.youtube.com/watch?v=4wdKIKt9HH4) | MLOps / cloud | P2 | To do |  |  |  |  |
-| 66 | 2024-03-09 | [US Visa Approval Prediction — ML Model Deployment](https://www.youtube.com/watch?v=p81ouOZVDTs) | MLOps / cloud | P2 | To do |  |  |  |  |
-| 67 | 2021-07-31 | [Why Is Multiple Inheritance Not Supported](https://www.youtube.com/watch?v=4aUubzr_og8) | Java interview | P3 | To do |  |  |  |  |
-| 68 | 2021-07-31 | [Java Constructors](https://www.youtube.com/watch?v=9hsHyurY3UM) | Java interview | P3 | To do |  |  |  |  |
-| 69 | 2021-07-25 | [Java Interview Help Course — Important Components of Java](https://www.youtube.com/watch?v=YPjJuAGA1h8) | Java interview | P3 | To do |  |  |  |  |
-| 70 | 2021-07-18 | [Java Interview Help Series — About Me](https://www.youtube.com/watch?v=4eQkhrwlQEU) | Java interview | P3 | To do |  |  |  |  |
-| 71 | 2021-07-18 | [Java Interview Series — Talk About Yourself](https://www.youtube.com/watch?v=jqvWw8tU4YY) | Java interview | P3 | To do |  |  |  |  |
-| 72 | 2021-07-17 | [Java Interview Question](https://www.youtube.com/watch?v=JGPC6Qu4-Vk) | Java interview | P3 | To do |  |  |  |  |
-| 73 | 2021-07-12 | [Build & Deploy a Serverless App on AWS (Node.js, Angular, Lambda, DynamoDB, CI/CD)](https://www.youtube.com/watch?v=LLQuBxFfwVE) | MLOps / cloud | P2 | To do |  |  |  |  |
 
 Notes:
 - Gradio / HF (2024): suggest 2–3 roundup posts rather than one blog per video.
@@ -140,3 +95,56 @@ Notes:
 | 2024-03-14 | [Devin AI or Devil AI?](https://www.youtube.com/watch?v=bbpTNhUTHzQ) | Opinion / news |
 | 2021-07-31 | [Recent Project](https://www.youtube.com/watch?v=uNLici-Qc1c) | Placeholder |
 | 2020-12-06 | [Outdated AWS EC2 Provisioning Method](https://www.youtube.com/watch?v=KaZmw7dN4SE) | Outdated |
+
+## 4. Skipped: published before 2026
+
+Policy (set 2026-12-14): no Medium blogs for videos published before 2026, because the content is outdated. These rows are not in the queue.
+
+| YouTube published | Video | Category | Reason |
+|---|---|---|---|
+| 2024-06-27 | [Intelligent Image Captioning App with Audio Feedback](https://www.youtube.com/watch?v=DGIZMiqbQYU) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-06-24 | [Inside Look RAG: LangChain, Anyscale, Gradio & ChromaDB on HF](https://www.youtube.com/watch?v=Lt_F4RHhvZE) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-06-21 | [Intelligent Object Detector with Audio (Gradio + HF)](https://www.youtube.com/watch?v=zX0RZ087MVo) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-06-18 | [Object Detector App with Gradio and Hugging Face](https://www.youtube.com/watch?v=LDtNdOiPktw) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-06-14 | [QnA App from Text File (Gradio + HF)](https://www.youtube.com/watch?v=3Af4N40fTzs) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-06-11 | [Multi-Language Translator App (Gradio + HF)](https://www.youtube.com/watch?v=FzXR7uQQpUw) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-06-08 | [Build a Chatbot in 2 Lines (Gradio + Mistral-7B)](https://www.youtube.com/watch?v=rMsT2p81BKk) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-06-07 | [Sentiment Analysis App (Gradio + HF)](https://www.youtube.com/watch?v=Pe9a-kntbVk) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-06-04 | [Seamless Deployment with CrewAI and Streamlit](https://www.youtube.com/watch?v=9vrk3j77WrU) | Ollama / CrewAI | Older than 2026, not worth a blog |
+| 2024-05-30 | [Build a YouTube Summarizer App (Gradio + HF)](https://www.youtube.com/watch?v=FJorlEh9fR8) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-05-27 | [Text Summarization App (Gradio, HF + local)](https://www.youtube.com/watch?v=oqqS7_k2YR4) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-05-20 | [Securely Hide Passwords and API Keys in Streamlit](https://www.youtube.com/watch?v=4QUYjiiqDwY) | Ollama / CrewAI / tools | Older than 2026, not worth a blog |
+| 2024-05-20 | [Insurance Charges: Pickle, Batch Processing, Inference (Colab, HF, Gradio)](https://www.youtube.com/watch?v=7XFcvS3lII8) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-05-20 | [What to Do When Your OpenAI Key Expires — Ollama](https://www.youtube.com/watch?v=V_SZPnhQSYY) | Ollama / CrewAI | Older than 2026, not worth a blog |
+| 2024-05-20 | [Eraser.io: System Design Diagram Generation](https://www.youtube.com/watch?v=Zvjs975eYbA) | Tools & diagrams | Older than 2026, not worth a blog |
+| 2024-05-20 | [Downloading Hugging Face Models for Your Research](https://www.youtube.com/watch?v=2JXjhBPWXV8) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-05-18 | [US Visa ML Project: Docker Container & Image Generation](https://www.youtube.com/watch?v=iUDFlnuMA_0) | MLOps / cloud | Older than 2026, not worth a blog |
+| 2024-05-16 | [Installing and Exploring OpenWebUI for Ollama](https://www.youtube.com/watch?v=L7TRnrRTqdo) | Ollama / CrewAI | Older than 2026, not worth a blog |
+| 2024-05-15 | [Gradio Tutorial: Hello Implementation on Google Colab](https://www.youtube.com/watch?v=0vK7AwUpRvY) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-05-10 | [Mastering Hugging Face: Profiles, Models, Datasets, Spaces](https://www.youtube.com/watch?v=ORYxbIPRsYM) | Gradio / HF | Older than 2026, not worth a blog |
+| 2024-05-10 | [Dockerizing Your ML Model: Download, Run, Validate Locally](https://www.youtube.com/watch?v=iEyi76CGfEE) | MLOps / cloud | Older than 2026, not worth a blog |
+| 2024-05-09 | [Generating Ollama with Hugging Face Models](https://www.youtube.com/watch?v=A1FGmSqFjQE) | Ollama / CrewAI | Older than 2026, not worth a blog |
+| 2024-05-09 | [OllamaBrainTweak: Mastering Model Behaviour](https://www.youtube.com/watch?v=6wY7FFkZkKY) | Ollama / CrewAI | Older than 2026, not worth a blog |
+| 2024-05-01 | [Trip Advisor: CrewAI on Lightning AI GPU, Ollama Mistral & LangChain (Part 1)](https://www.youtube.com/watch?v=uyaBoviBNtI) | Ollama / CrewAI | Older than 2026, not worth a blog |
+| 2024-04-29 | [Faster Dependency Installs with Python Poetry](https://www.youtube.com/watch?v=846ZSDXNnU0) | Python & setup | Older than 2026, not worth a blog |
+| 2024-04-29 | [Run Python 24/7 Free with Lightning AI](https://www.youtube.com/watch?v=uM29F-8FcJA) | Python & setup | Older than 2026, not worth a blog |
+| 2024-04-25 | [Streamlit + OpenAI on Google Colab](https://www.youtube.com/watch?v=x4As_BkAQYE) | Ollama / CrewAI / tools | Older than 2026, not worth a blog |
+| 2024-04-25 | [Building Your Portfolio Website with GitHub Pages](https://www.youtube.com/watch?v=y72UD1gbHQs) | Python & setup | Older than 2026, not worth a blog |
+| 2024-04-19 | [Understanding GitHub Code as Animation using Draw.io Mermaid](https://www.youtube.com/watch?v=phItpLleyYQ) | Tools & diagrams | Older than 2026, not worth a blog |
+| 2024-04-15 | [ISD Deployment on AWS EC2](https://www.youtube.com/watch?v=fL1Zdcso5mQ) | MLOps / cloud | Older than 2026, not worth a blog |
+| 2024-04-15 | [ISD: Fixed Deployment Issues on Docker](https://www.youtube.com/watch?v=pZEuDcqFRbU) | MLOps / cloud | Older than 2026, not worth a blog |
+| 2024-04-12 | [Elevate Your GitHub Profile](https://www.youtube.com/watch?v=aXpeHjfR7M4) | Python & setup | Older than 2026, not worth a blog |
+| 2024-04-09 | [Improve Coding Productivity with GitHub Copilot (free)](https://www.youtube.com/watch?v=GMJdtfG8DZU) | Python & setup | Older than 2026, not worth a blog |
+| 2024-04-09 | [Create Animations using PowerPoint (GIF export)](https://www.youtube.com/watch?v=WHO_aMZ_Cvg) | Tools & diagrams | Older than 2026, not worth a blog |
+| 2024-04-02 | [Mastering PowerPoint: Animation Demonstration](https://www.youtube.com/watch?v=JwiPw7HeVpM) | Tools & diagrams | Older than 2026, not worth a blog |
+| 2024-03-27 | [Mastering Draw.io in 30 Minutes](https://www.youtube.com/watch?v=9jCEGI5SkHM) | Tools & diagrams | Older than 2026, not worth a blog |
+| 2024-03-21 | [Deep Learning Deployment on AWS: Chest Disease Classification](https://www.youtube.com/watch?v=VKRxq0-pYCw) | MLOps / cloud | Older than 2026, not worth a blog |
+| 2024-03-19 | [Deep Learning: Chest Disease Classification from CT Scans](https://www.youtube.com/watch?v=4wdKIKt9HH4) | MLOps / cloud | Older than 2026, not worth a blog |
+| 2024-03-09 | [US Visa Approval Prediction — ML Model Deployment](https://www.youtube.com/watch?v=p81ouOZVDTs) | MLOps / cloud | Older than 2026, not worth a blog |
+| 2021-07-31 | [Why Is Multiple Inheritance Not Supported](https://www.youtube.com/watch?v=4aUubzr_og8) | Java interview | Older than 2026, not worth a blog |
+| 2021-07-31 | [Java Constructors](https://www.youtube.com/watch?v=9hsHyurY3UM) | Java interview | Older than 2026, not worth a blog |
+| 2021-07-25 | [Java Interview Help Course — Important Components of Java](https://www.youtube.com/watch?v=YPjJuAGA1h8) | Java interview | Older than 2026, not worth a blog |
+| 2021-07-18 | [Java Interview Help Series — About Me](https://www.youtube.com/watch?v=4eQkhrwlQEU) | Java interview | Older than 2026, not worth a blog |
+| 2021-07-18 | [Java Interview Series — Talk About Yourself](https://www.youtube.com/watch?v=jqvWw8tU4YY) | Java interview | Older than 2026, not worth a blog |
+| 2021-07-17 | [Java Interview Question](https://www.youtube.com/watch?v=JGPC6Qu4-Vk) | Java interview | Older than 2026, not worth a blog |
+| 2021-07-12 | [Build & Deploy a Serverless App on AWS (Node.js, Angular, Lambda, DynamoDB, CI/CD)](https://www.youtube.com/watch?v=LLQuBxFfwVE) | MLOps / cloud | Older than 2026, not worth a blog |
