@@ -5,9 +5,11 @@ tags: [Retrieval Augmented Generation, Vector Database, Embeddings, Artificial I
 youtube: https://www.youtube.com/watch?v=xXcWe2V0sKw
 video_date: 2026-11-21
 series: "AI Pioneers Cohort 1, Week 4"
-status: draft
+status: published
 medium_draft: https://medium.com/p/cfa3707e96a7/edit
 medium_draft_saved: 2026-12-14
+medium_post: https://medium.com/@mayankchugh.jobathk/semantic-search-from-first-principles-embeddings-chromadb-and-the-distance-score-trap-cfa3707e96a7
+medium_published: 2026-12-14
 preview_image: "TODO: add the ingest and query flow diagram"
 ---
 
