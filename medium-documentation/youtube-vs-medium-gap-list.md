@@ -51,7 +51,7 @@ Tracking columns: enter the date each stage is done (YYYY-MM-DD). **Created** = 
 
 | # | YouTube published | Video | Category | Priority | Blog status | Created | Reviewed | Updated | Finalising |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-11-21 | [Embeddings & Vector Databases: ChromaDB, Semantic Search & Hugging Face (Week 4)](https://www.youtube.com/watch?v=xXcWe2V0sKw) | AI Pioneers | P1 | To do |  |  |  |  |
+| 1 | 2026-11-21 | [Embeddings & Vector Databases: ChromaDB, Semantic Search & Hugging Face (Week 4)](https://www.youtube.com/watch?v=xXcWe2V0sKw) | AI Pioneers | P1 | Ready to publish — [draft](blogs/2026-11-21-embeddings-chromadb-semantic-search.md) · [LinkedIn](linkedin/2026-11-21-embeddings-chromadb-semantic-search.md) | 2026-12-14 | 2026-12-14 | 2026-12-14 | 2026-12-14 |
 | 2 | 2026-11-13 | [Self-Query Retrieval in LangChain — LLM Metadata Filters (Ep 6)](https://www.youtube.com/watch?v=Diw3eKOLEzg) | Advanced RAG | P1 | To do |  |  |  |  |
 | 3 | 2026-11-10 | [RAG Explained: 5 Chunking Strategies + Build a RAG Pipeline (Week 5)](https://www.youtube.com/watch?v=i_ePwtObIOk) | AI Pioneers | P1 | To do |  |  |  |  |
 | 4 | 2026-11-03 | [Python, uv, Git & Ollama on Windows — Complete AI Setup (Hinglish)](https://www.youtube.com/watch?v=k3xxTtS8KVM) | Python & setup | P2 | To do |  |  |  |  |
