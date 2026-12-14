@@ -3,7 +3,10 @@ title: "Semantic search: what the scores really mean"
 source_video: https://www.youtube.com/watch?v=xXcWe2V0sKw
 blog_draft: medium-documentation/blogs/2026-11-21-embeddings-chromadb-semantic-search.md
 written: 2026-12-14
-status: waiting for Medium link
+status: posted on LinkedIn
+linkedin_posted: 2026-12-14
+medium_post: https://medium.com/@mayankchugh.jobathk/semantic-search-from-first-principles-embeddings-chromadb-and-the-distance-score-trap-cfa3707e96a7
+medium_published: 2026-12-14
 ---
 
 "Server is down" and "host is unresponsive" share almost no words. Your SQL LIKE query has no idea they are the same incident.
