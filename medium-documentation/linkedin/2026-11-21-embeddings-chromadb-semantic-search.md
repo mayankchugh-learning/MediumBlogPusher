@@ -24,7 +24,7 @@ And whole-file indexing is only a starting point. Long documents need chunking a
 
 What distance metric is your vector store using? Did you choose it, or inherit it?
 
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/semantic-search-from-first-principles-embeddings-chromadb-and-the-distance-score-trap-cfa3707e96a7
 🎥 Full session: https://www.youtube.com/watch?v=xXcWe2V0sKw
 
 #RAG #VectorDatabase #Embeddings #ChromaDB #AIEngineering
