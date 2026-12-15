@@ -9,7 +9,7 @@ Purpose: find GitHub repos created in 2026 that have no Medium blog and no YouTu
 
 ## Focus now
 
-No repo is approved yet. Mayank confirms each repo before any work starts (Decision cell must start with "Approved").
+MCP-in-Langchain: approved by Mayank in chat on 2026-12-15. Blog and LinkedIn files are written; the Medium draft is not saved yet because the Medium editor did not load. Mayank confirms each repo before any work starts (Decision cell must start with "Approved").
 
 AgenticAI_ProjectWith_MCP (the Vetter AI project) was dropped from this queue on 2026-12-14: its blog and video already exist, and any further Vetter AI blog comes from the daily YouTube-to-Medium sync task.
 
@@ -19,7 +19,7 @@ AgenticAI_ProjectWith_MCP (the Vetter AI project) was dropped from this queue on
 |---|---|---|---|---|---|---|
 | 1 | 2026-11-15 | portable-ai-interview-coach | — | — | Skip: near-empty |  |
 | 2 | 2026-10-06 | AgenticAI_ProjectWith_MCP | Yes (2026-12-11) | Yes (Vetter AI Explained Ep 1) | Skip: handled elsewhere | Dropped from this queue by Mayank on 2026-12-14. Medium post and video already exist; covered by the YouTube-to-Medium sync task. |
-| 3 | 2026-10-04 | MCP-in-Langchain | — | — | Candidate (later) | Top-10 shortlist, not started. |
+| 3 | 2026-10-04 | MCP-in-Langchain | Not saved yet (Medium editor did not load on 2026-12-15); [blog file](blogs/2026-10-04-mcp-in-langchain-cinebot.md) | — | Approved (2026-12-15): blog and LinkedIn written, Medium draft pending | [LinkedIn file](linkedin/2026-10-04-mcp-in-langchain-cinebot.md). Next run: save the Medium draft from the existing blog file, do not rewrite it. |
 | 4 | 2026-09-19 | time-track-mcp-server-application | — | — | Candidate (later) | Top-10 shortlist, not started. |
 | 5 | 2026-08-28 | MCP-Indepts | — | — | Candidate (later) | Top-10 shortlist, not started. |
 | 6 | 2026-08-27 | Self-Service-Sales-BI-Solution-with-Microsoft-Fabric-End-to-End | — | Yes (2026-08-28) | Covered | Covered by video; blog pending in video queue |
@@ -66,6 +66,12 @@ AgenticAI_ProjectWith_MCP (the Vetter AI project) was dropped from this queue on
 | 47 | 2026-01-30 | MayankChughWebsite | — | — | Not reviewed |  |
 | 48 | 2026-01-30 | Candlestick-Reference | — | — | Not reviewed |  |
 | 49 | 2026-01-22 | uvdemo | — | — | Not reviewed |  |
+
+## YouTube eligibility
+
+| Repo | Eligible for YouTube | Why | Proposed video title | Target date | Blog status |
+|---|---|---|---|---|---|
+| MCP-in-Langchain | Yes | Runnable notebooks with a live multi-server demo, clear architecture and failure-handling story, enough substance for 8-15 minutes, created in 2026, and no video for it is listed in this tracker | MCP in LangChain: tool errors, human approval and elicitation (CineBot walkthrough) | 2026-12-22 (proposed, Mayank to confirm) | Draft written; Medium draft not saved yet |
 
 ## Next in line after the focus repo
 
