@@ -6,6 +6,8 @@ youtube: https://www.youtube.com/watch?v=Diw3eKOLEzg
 video_date: 2026-11-13
 series: "Advanced RAG, Episode 6"
 status: draft
+medium_draft: https://medium.com/p/00d0f2aa87ef/edit
+medium_draft_saved: 2026-12-16
 preview_image: "TODO: add self-query pipeline diagram"
 ---
 
