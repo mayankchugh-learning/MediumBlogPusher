@@ -10,7 +10,7 @@ medium_draft: https://medium.com/p/00d0f2aa87ef/edit
 medium_draft_saved: 2026-12-16
 medium_post: https://medium.com/@mayankchugh.jobathk/self-query-retrieval-in-langchain-when-rag-gives-the-wrong-answer-without-an-error-00d0f2aa87ef
 medium_published: 2026-12-16
-preview_image: "TODO: add self-query pipeline diagram"
+preview_image: "Self-query pipeline diagram (first image in the article)"
 ---
 
 # Self-Query Retrieval in LangChain: When RAG Gives the Wrong Answer Without an Error
