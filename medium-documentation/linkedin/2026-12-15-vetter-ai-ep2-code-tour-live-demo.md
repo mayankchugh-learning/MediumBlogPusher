@@ -3,7 +3,9 @@ title: "I changed a rejected verdict in the database and the audit trail caught 
 source_video: https://www.youtube.com/watch?v=XSeggGH0b1A
 blog_draft: medium-documentation/blogs/2026-12-15-vetter-ai-ep2-code-tour-live-demo.md
 written: 2026-12-15
-status: waiting for Medium link
+status: ready to post on LinkedIn (Medium link added)
+medium_post: https://medium.com/@mayankchugh.jobathk/i-tampered-with-the-database-the-audit-trail-caught-me-inside-vetter-ai-code-to-live-demo-1c7c5ca6f558
+medium_published: 2026-12-16
 ---
 
 Three AI agents rejected a purchase request. Then I opened the database and quietly changed the verdict to "approved".
