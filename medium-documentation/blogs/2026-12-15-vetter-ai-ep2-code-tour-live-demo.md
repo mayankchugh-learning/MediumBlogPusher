@@ -5,7 +5,9 @@ tags: [Artificial Intelligence, AI Agents, RAG, FastAPI, Generative AI]
 youtube: https://www.youtube.com/watch?v=XSeggGH0b1A
 video_date: 2026-12-15
 series: "Vetter AI, Episode 2"
-status: draft
+status: published
+medium_post: https://medium.com/@mayankchugh.jobathk/i-tampered-with-the-database-the-audit-trail-caught-me-inside-vetter-ai-code-to-live-demo-1c7c5ca6f558
+medium_published: 2026-12-16
 preview_image: "TODO: add request-flow diagram"
 ---
 
