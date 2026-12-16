@@ -19,7 +19,7 @@ What stood out:
 
 One honest lesson: on a difficult question, the small local model generated no filter at all and returned all 12 shipments. No exception, just wrong retrieval. You also pay for two LLM calls per question. Validate the filter before you trust the answer.
 
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/self-query-retrieval-in-langchain-when-rag-gives-the-wrong-answer-without-an-error-00d0f2aa87ef
 🎥 Full session: https://www.youtube.com/watch?v=Diw3eKOLEzg
 
 What silent retrieval failure have you run into?
