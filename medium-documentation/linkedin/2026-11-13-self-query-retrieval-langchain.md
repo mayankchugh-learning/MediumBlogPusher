@@ -3,7 +3,10 @@ title: "Your RAG system can be wrong without throwing an error"
 source_video: https://www.youtube.com/watch?v=Diw3eKOLEzg
 blog_draft: medium-documentation/blogs/2026-11-13-self-query-retrieval-langchain.md
 written: 2026-12-16
-status: waiting for Medium link
+status: posted on LinkedIn
+linkedin_posted: 2026-12-16
+medium_post: https://medium.com/@mayankchugh.jobathk/self-query-retrieval-in-langchain-when-rag-gives-the-wrong-answer-without-an-error-00d0f2aa87ef
+medium_published: 2026-12-16
 ---
 
 Your RAG system can give the wrong answer without throwing a single error.
