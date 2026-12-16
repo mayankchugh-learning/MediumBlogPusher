@@ -53,7 +53,7 @@ Tracking columns: enter the date each stage is done (YYYY-MM-DD). **Created** = 
 
 | # | YouTube published | Video | Category | Priority | Blog status | Created | Reviewed | Updated | Finalising |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-11-13 | [Self-Query Retrieval in LangChain — LLM Metadata Filters (Ep 6)](https://www.youtube.com/watch?v=Diw3eKOLEzg) | Advanced RAG | P1 | Ready to publish — [draft](blogs/2026-11-13-self-query-retrieval-langchain.md) · [LinkedIn](linkedin/2026-11-13-self-query-retrieval-langchain.md) · Medium draft pending (Cloudflare human check on 2026-12-16) | 2026-12-16 | 2026-12-16 | 2026-12-16 | 2026-12-16 |
+| 1 | 2026-11-13 | [Self-Query Retrieval in LangChain — LLM Metadata Filters (Ep 6)](https://www.youtube.com/watch?v=Diw3eKOLEzg) | Advanced RAG | P1 | Ready to publish — [draft](blogs/2026-11-13-self-query-retrieval-langchain.md) · [LinkedIn](linkedin/2026-11-13-self-query-retrieval-langchain.md) · [Medium draft](https://medium.com/p/00d0f2aa87ef/edit) | 2026-12-16 | 2026-12-16 | 2026-12-16 | 2026-12-16 |
 | 2 | 2026-11-10 | [RAG Explained: 5 Chunking Strategies + Build a RAG Pipeline (Week 5)](https://www.youtube.com/watch?v=i_ePwtObIOk) | AI Pioneers | P1 | To do |  |  |  |  |
 | 3 | 2026-11-03 | [Python, uv, Git & Ollama on Windows — Complete AI Setup (Hinglish)](https://www.youtube.com/watch?v=k3xxTtS8KVM) | Python & setup | P2 | To do |  |  |  |  |
 | 4 | 2026-10-28 | [My RAG Compressor Deleted the Answer — Contextual Compression (Ep 6)](https://www.youtube.com/watch?v=Emvui2Haykc) | Advanced RAG | P1 | To do |  |  |  |  |
