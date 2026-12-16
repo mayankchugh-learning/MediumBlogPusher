@@ -11,6 +11,8 @@ Purpose: find GitHub repos created in 2026 that have no Medium blog and no YouTu
 
 MCP-in-Langchain: approved by Mayank in chat on 2026-12-15. Blog and LinkedIn files are written and the unpublished Medium draft was saved on 2026-12-16. Mayank confirms each repo before any work starts (Decision cell must start with "Approved").
 
+time-track-mcp-server-application: approved by Mayank in chat on 2026-12-16. Blog and LinkedIn files are written and the unpublished Medium draft was saved the same day.
+
 AgenticAI_ProjectWith_MCP (the Vetter AI project) was dropped from this queue on 2026-12-14: its blog and video already exist, and any further Vetter AI blog comes from the daily YouTube-to-Medium sync task.
 
 ## All 2026 repos (49)
@@ -20,7 +22,7 @@ AgenticAI_ProjectWith_MCP (the Vetter AI project) was dropped from this queue on
 | 1 | 2026-11-15 | portable-ai-interview-coach | — | — | Skip: near-empty |  |
 | 2 | 2026-10-06 | AgenticAI_ProjectWith_MCP | Yes (2026-12-11) | Yes (Vetter AI Explained Ep 1) | Skip: handled elsewhere | Dropped from this queue by Mayank on 2026-12-14. Medium post and video already exist; covered by the YouTube-to-Medium sync task. |
 | 3 | 2026-10-04 | MCP-in-Langchain | Draft saved: [Medium draft](https://medium.com/p/4a19d94dcc9f/edit) · [blog file](blogs/2026-10-04-mcp-in-langchain-cinebot.md) | — | Done (draft ready for Mayank) | [LinkedIn file](linkedin/2026-10-04-mcp-in-langchain-cinebot.md). Draft saved 2026-12-16; unpublished. Mayank publishes it and adds the diagram images. |
-| 4 | 2026-09-19 | time-track-mcp-server-application | — | — | Candidate (later) | Top-10 shortlist, not started. |
+| 4 | 2026-09-19 | time-track-mcp-server-application | Draft saved: [Medium draft](https://medium.com/p/29647a7a97b7/edit) · [blog file](blogs/2026-09-19-time-track-mcp-server.md) | — | Done (draft ready for Mayank) | [LinkedIn file](linkedin/2026-09-19-time-track-mcp-server.md). Approved by Mayank in chat on 2026-12-16. Draft saved 2026-12-16; unpublished. Mayank publishes it and adds the diagram images. |
 | 5 | 2026-08-28 | MCP-Indepts | — | — | Candidate (later) | Top-10 shortlist, not started. |
 | 6 | 2026-08-27 | Self-Service-Sales-BI-Solution-with-Microsoft-Fabric-End-to-End | — | Yes (2026-08-28) | Covered | Covered by video; blog pending in video queue |
 | 7 | 2026-08-19 | agentic-rag-framework-01 | — | — | Skip: near-empty |  |
@@ -72,6 +74,7 @@ AgenticAI_ProjectWith_MCP (the Vetter AI project) was dropped from this queue on
 | Repo | Eligible for YouTube | Why | Proposed video title | Target date | Blog status |
 |---|---|---|---|---|---|
 | MCP-in-Langchain | Yes | Runnable notebooks with a live multi-server demo, clear architecture and failure-handling story, enough substance for 8-15 minutes, created in 2026, and no video for it is listed in this tracker | MCP in LangChain: tool errors, human approval and elicitation (CineBot walkthrough) | 2026-12-22 (proposed, Mayank to confirm) | Draft saved on Medium (unpublished), ready for Mayank |
+| time-track-mcp-server-application | Yes | Runnable demo (website and assistant sharing one database), clear architecture story, enough substance for 8-15 minutes, created in 2026, and no TimeTrack video is on the @itaienthusiast long-form tab (checked 2026-12-16) | One timesheet, two front doors: build a FastMCP server inside FastAPI | 2026-12-29 (proposed, Mayank to confirm) | Draft saved on Medium (unpublished), ready for Mayank |
 
 ## Next in line after the focus repo
 
