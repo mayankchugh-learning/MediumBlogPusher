@@ -5,6 +5,8 @@ tags: [Model Context Protocol, LangChain, Python, AI Agents, Artificial Intellig
 repo: https://github.com/mayankchugh-learning/MCP-in-Langchain
 repo_created: 2026-10-04
 status: draft
+medium_draft: https://medium.com/p/4a19d94dcc9f/edit
+medium_draft_saved: 2026-12-16
 preview_image: "TODO: add architecture diagram"
 ---
 
