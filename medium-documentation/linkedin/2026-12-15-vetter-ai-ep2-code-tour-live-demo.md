@@ -21,7 +21,7 @@ What stood out:
 
 One honest trade-off: tamper-evident is not tamper-proof. Nothing stopped me editing the row. The system caught it afterwards. And all of this still runs on my laptop, which is a demo, not a product. Episode 3 deploys it to Google Cloud.
 
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/i-tampered-with-the-database-the-audit-trail-caught-me-inside-vetter-ai-code-to-live-demo-1c7c5ca6f558
 🎥 Full session: https://www.youtube.com/watch?v=XSeggGH0b1A
 
 #AIAgents #RAG #EnterpriseAI #FastAPI #AIEngineering
