@@ -5,9 +5,11 @@ tags: [Retrieval Augmented Gen, LangChain, LLM, Vector Database, Artificial Inte
 youtube: https://www.youtube.com/watch?v=Diw3eKOLEzg
 video_date: 2026-11-13
 series: "Advanced RAG, Episode 6"
-status: draft
+status: published
 medium_draft: https://medium.com/p/00d0f2aa87ef/edit
 medium_draft_saved: 2026-12-16
+medium_post: https://medium.com/@mayankchugh.jobathk/self-query-retrieval-in-langchain-when-rag-gives-the-wrong-answer-without-an-error-00d0f2aa87ef
+medium_published: 2026-12-16
 preview_image: "TODO: add self-query pipeline diagram"
 ---
 
