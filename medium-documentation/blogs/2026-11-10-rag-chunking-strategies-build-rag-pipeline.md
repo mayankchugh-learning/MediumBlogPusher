@@ -6,10 +6,14 @@ youtube: https://www.youtube.com/watch?v=i_ePwtObIOk
 video_date: 2026-11-10
 series: "AI Pioneers Cohort 1, Week 5"
 status: draft
-preview_image: "TODO: add the ingestion and query pipeline diagram"
+medium_draft: https://medium.com/p/980cb459193e/edit
+medium_draft_saved: 2026-12-17
+preview_image: "Ingestion and query pipeline diagram (first image in the draft)"
 ---
 
 # Five Chunking Strategies for RAG, and the Pipeline I Built to Test Them
+
+Your RAG answer can only be as good as the chunk you retrieve.
 
 Think of RAG as Google for your private documents. You don't hand Google your whole hard drive every time you search. It indexes pages and retrieves the right ones for each query. Retrieval-Augmented Generation does the same with your documents, then asks an LLM to write the answer from what was found.
 
@@ -58,7 +62,7 @@ There is no universal setting. A tiny chunk or a tiny overlap may work for one c
 
 ## Five chunking strategies
 
-I used three short Markdown documents: a VPN runbook, an incident playbook and a password policy.
+I used three short Markdown documents: a VPN runbook, an incident playbook and a password policy. They are small on purpose, so read what follows as a demonstration of how each method behaves, not as a benchmark.
 
 ### 1. Fixed size with overlap
 
