@@ -5,6 +5,8 @@ tags: [Mcp Server, Python, AI Agent, LLM, Software Development]
 repo: https://github.com/mayankchugh-learning/MCP-Indepts
 repo_created: 2026-08-28
 status: draft
+medium_draft: https://medium.com/p/d79867463121/edit
+medium_draft_saved: 2026-12-17
 preview_image: "TODO: add architecture diagram (host, clients and servers)"
 ---
 
