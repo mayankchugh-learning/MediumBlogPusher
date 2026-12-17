@@ -22,7 +22,8 @@ One lesson from the live demo: it was not clean. One provider gave poor answers 
 
 Which chunking strategy has held up on your documents?
 
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/five-chunking-strategies-for-rag-and-the-pipeline-i-built-to-test-them-980cb459193e
+
 🎥 Full session: https://www.youtube.com/watch?v=i_ePwtObIOk
 
 #RAG #GenerativeAI #LangChain #AIEngineering #LLM
