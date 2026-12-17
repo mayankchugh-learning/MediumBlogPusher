@@ -3,7 +3,10 @@ title: "Five RAG chunking strategies, one question they all depend on"
 source_video: https://www.youtube.com/watch?v=i_ePwtObIOk
 blog_draft: medium-documentation/blogs/2026-11-10-rag-chunking-strategies-build-rag-pipeline.md
 written: 2026-12-17
-status: waiting for Medium link
+status: posted on LinkedIn
+linkedin_posted: 2026-12-17
+medium_post: https://medium.com/@mayankchugh.jobathk/five-chunking-strategies-for-rag-and-the-pipeline-i-built-to-test-them-980cb459193e
+medium_published: 2026-12-17
 ---
 
 Your RAG answer can only be as good as the chunk you retrieved.
