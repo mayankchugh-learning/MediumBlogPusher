@@ -1,7 +1,7 @@
 # YouTube vs Medium — Content Gap List
 
 **Channel:** [@itaienthusiast](https://www.youtube.com/@itaienthusiast)
-**Reviewed:** 2026-12-16 — 97 long-form videos (Shorts and live streams not included) vs 24 published Medium posts
+**Reviewed:** 2026-12-17 — 97 long-form videos (Shorts and live streams not included) vs 24 published Medium posts
 **Method:** Title-based matching; "Partial" matches may not cover the full video. All tables are sorted by date, newest first.
 **Dates:** YouTube = publish date on the video page. Medium = "Published" date on the story (not the "Updated" date).
 
@@ -54,7 +54,7 @@ Tracking columns: enter the date each stage is done (YYYY-MM-DD). **Created** = 
 
 | # | YouTube published | Video | Category | Priority | Blog status | Created | Reviewed | Updated | Finalising |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-11-10 | [RAG Explained: 5 Chunking Strategies + Build a RAG Pipeline (Week 5)](https://www.youtube.com/watch?v=i_ePwtObIOk) | AI Pioneers | P1 | To do |  |  |  |  |
+| 1 | 2026-11-10 | [RAG Explained: 5 Chunking Strategies + Build a RAG Pipeline (Week 5)](https://www.youtube.com/watch?v=i_ePwtObIOk) | AI Pioneers | P1 | Ready to publish — [draft](blogs/2026-11-10-rag-chunking-strategies-build-rag-pipeline.md) · [LinkedIn](linkedin/2026-11-10-rag-chunking-strategies-build-rag-pipeline.md) | 2026-12-17 | 2026-12-17 | 2026-12-17 | 2026-12-17 |
 | 2 | 2026-11-03 | [Python, uv, Git & Ollama on Windows — Complete AI Setup (Hinglish)](https://www.youtube.com/watch?v=k3xxTtS8KVM) | Python & setup | P2 | To do |  |  |  |  |
 | 3 | 2026-10-28 | [My RAG Compressor Deleted the Answer — Contextual Compression (Ep 6)](https://www.youtube.com/watch?v=Emvui2Haykc) | Advanced RAG | P1 | To do |  |  |  |  |
 | 4 | 2026-10-22 | [LangChain & Ollama: Memory Chatbot + Multi-LLM Apps (AI Pioneers)](https://www.youtube.com/watch?v=Efr4hKoMeq0) | AI Pioneers | P1 | To do |  |  |  |  |
