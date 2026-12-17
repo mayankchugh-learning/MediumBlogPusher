@@ -5,9 +5,11 @@ tags: [RAG, LangChain, Generative AI, Python, Artificial Intelligence]
 youtube: https://www.youtube.com/watch?v=i_ePwtObIOk
 video_date: 2026-11-10
 series: "AI Pioneers Cohort 1, Week 5"
-status: draft
+status: published
 medium_draft: https://medium.com/p/980cb459193e/edit
 medium_draft_saved: 2026-12-17
+medium_post: https://medium.com/@mayankchugh.jobathk/five-chunking-strategies-for-rag-and-the-pipeline-i-built-to-test-them-980cb459193e
+medium_published: 2026-12-17
 preview_image: "Ingestion and query pipeline diagram (first image in the draft)"
 ---
 
