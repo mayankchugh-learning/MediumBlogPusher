@@ -1,7 +1,7 @@
 # YouTube vs Medium — Content Gap List
 
 **Channel:** [@itaienthusiast](https://www.youtube.com/@itaienthusiast)
-**Reviewed:** 2026-12-17 — 97 long-form videos (Shorts and live streams not included) vs 25 published Medium posts
+**Reviewed:** 2026-12-18 — 97 long-form videos (Shorts and live streams not included) vs 25 published Medium posts
 **Method:** Title-based matching; "Partial" matches may not cover the full video. All tables are sorted by date, newest first.
 **Dates:** YouTube = publish date on the video page. Medium = "Published" date on the story (not the "Updated" date).
 
@@ -55,7 +55,7 @@ Tracking columns: enter the date each stage is done (YYYY-MM-DD). **Created** = 
 
 | # | YouTube published | Video | Category | Priority | Blog status | Created | Reviewed | Updated | Finalising |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-11-03 | [Python, uv, Git & Ollama on Windows — Complete AI Setup (Hinglish)](https://www.youtube.com/watch?v=k3xxTtS8KVM) | Python & setup | P2 | To do |  |  |  |  |
+| 1 | 2026-11-03 | [Python, uv, Git & Ollama on Windows — Complete AI Setup (Hinglish)](https://www.youtube.com/watch?v=k3xxTtS8KVM) | Python & setup | P2 | Ready to publish — [draft](blogs/2026-11-03-python-uv-git-ollama-windows-setup.md) · [LinkedIn](linkedin/2026-11-03-python-uv-git-ollama-windows-setup.md) | 2026-12-18 | 2026-12-18 | 2026-12-18 | 2026-12-18 |
 | 2 | 2026-10-28 | [My RAG Compressor Deleted the Answer — Contextual Compression (Ep 6)](https://www.youtube.com/watch?v=Emvui2Haykc) | Advanced RAG | P1 | To do |  |  |  |  |
 | 3 | 2026-10-22 | [LangChain & Ollama: Memory Chatbot + Multi-LLM Apps (AI Pioneers)](https://www.youtube.com/watch?v=Efr4hKoMeq0) | AI Pioneers | P1 | To do |  |  |  |  |
 | 4 | 2026-10-19 | [Microsoft Fabric Explained: OneLake, Lakehouse, Pipelines & Live Demo](https://www.youtube.com/watch?v=RZoOsxu1tfQ) | Fabric / Azure | P1 | To do |  |  |  |  |
