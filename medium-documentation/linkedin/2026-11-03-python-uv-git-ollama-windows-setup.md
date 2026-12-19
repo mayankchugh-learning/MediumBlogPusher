@@ -18,7 +18,7 @@ What we covered:
 → Git, GitHub, and the hidden .git folder that blocks you
 → Ollama running Llama 3.1 8B locally, then a support-ticket classification exercise
 
-The honest lesson: some failures never got a clean root cause. When Python went "not found", the practical fix was a fresh reinstall and a version check, not a theory. And on hardware, 8 GB of RAM is the minimum for local Ollama, 16 GB is what you want.
+The honest lesson: half the errors looked like config puzzles and were not. "Python not found" simply meant Python was not installed, and the .git folder we could not delete was read-only. Check the boring explanation first. And on hardware, 8 GB of RAM is the minimum for local Ollama, 16 GB is what you want.
 
 If you are moving into AI engineering from another IT role, expect this stage. Fixing it is part of the skill.
 
