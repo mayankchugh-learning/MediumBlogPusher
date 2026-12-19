@@ -22,7 +22,7 @@ The honest lesson: this is only the first stage. Chunking, retrieval and generat
 
 Still, getting the text out cleanly is where a lot of RAG quality is decided.
 
-📝 Written walkthrough: [Medium link - add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/dont-fine-tune-yet-rag-vs-fine-tuning-vs-long-context-and-the-five-questions-i-ask-first-a9d5a336da4d
 💻 Code: https://github.com/mayankchugh-learning/MoultiModalRAG
 
 What do you use to parse messy PDFs before RAG?
