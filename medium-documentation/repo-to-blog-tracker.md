@@ -15,6 +15,8 @@ time-track-mcp-server-application: approved by Mayank in chat on 2026-12-16. Blo
 
 MCP-Indepts: approved by Mayank in chat on 2026-12-17. Blog and LinkedIn files are written and the unpublished Medium draft was saved the same day.
 
+MoultiModalRAG: approved by Mayank in chat on 2026-12-19. Blog and LinkedIn files are written and the unpublished Medium draft was saved the same day. The repo is an early scaffold (only the PDF parsing stage is implemented), so the blog covers that stage and says so.
+
 AgenticAI_ProjectWith_MCP (the Vetter AI project) was dropped from this queue on 2026-12-14: its blog and video already exist, and any further Vetter AI blog comes from the daily YouTube-to-Medium sync task.
 
 ## All 2026 repos (49)
@@ -28,7 +30,7 @@ AgenticAI_ProjectWith_MCP (the Vetter AI project) was dropped from this queue on
 | 5 | 2026-08-28 | MCP-Indepts | Draft saved: [Medium draft](https://medium.com/p/d79867463121/edit) · [blog file](blogs/2026-08-28-mcp-architecture-warmup.md) | — | Done (draft ready for Mayank) | [LinkedIn file](linkedin/2026-08-28-mcp-architecture-warmup.md). Approved by Mayank in chat on 2026-12-17. Draft saved 2026-12-17; unpublished. Mayank publishes it and adds the diagram images. |
 | 6 | 2026-08-27 | Self-Service-Sales-BI-Solution-with-Microsoft-Fabric-End-to-End | — | Yes (2026-08-28) | Covered | Covered by video; blog pending in video queue |
 | 7 | 2026-08-19 | agentic-rag-framework-01 | — | — | Skip: near-empty |  |
-| 8 | 2026-08-19 | MoultiModalRAG | — | — | Candidate (later) | Top-10 shortlist, not started. |
+| 8 | 2026-08-19 | MoultiModalRAG | Draft saved: [Medium draft](https://medium.com/p/2bd755048c82/edit) · [blog file](blogs/2026-08-19-multimodal-rag-pdf-parsing.md) | — | Done (draft ready for Mayank) | [LinkedIn file](linkedin/2026-08-19-multimodal-rag-pdf-parsing.md). Approved by Mayank in chat on 2026-12-19. Draft saved 2026-12-19; unpublished. Mayank publishes it and adds the diagram images. |
 | 9 | 2026-08-08 | AI_Pioneer_Cohort_1_RAG_Project_with_FAST_API_And_Upload_PDF- | — | — | Skip: near-empty |  |
 | 10 | 2026-07-20 | r | — | — | Skip: fork |  |
 | 11 | 2026-07-09 | Finance-FAQ-Assistant-Fine-Tuning-with-Unsloth | — | Yes (2026-07-10) | Covered | Covered by video; blog pending in video queue |
@@ -78,6 +80,7 @@ AgenticAI_ProjectWith_MCP (the Vetter AI project) was dropped from this queue on
 | MCP-in-Langchain | Yes | Runnable notebooks with a live multi-server demo, clear architecture and failure-handling story, enough substance for 8-15 minutes, created in 2026, and no video for it is listed in this tracker | MCP in LangChain: tool errors, human approval and elicitation (CineBot walkthrough) | 2026-12-22 (proposed, Mayank to confirm) | Draft saved on Medium (unpublished), ready for Mayank |
 | time-track-mcp-server-application | Yes | Runnable demo (website and assistant sharing one database), clear architecture story, enough substance for 8-15 minutes, created in 2026, and no TimeTrack video is on the @itaienthusiast long-form tab (checked 2026-12-16) | One timesheet, two front doors: build a FastMCP server inside FastAPI | 2026-12-29 (proposed, Mayank to confirm) | Draft saved on Medium (unpublished), ready for Mayank |
 | MCP-Indepts | Yes | Runnable two-tool server in MCP Inspector and a clear host, client and server diagram story, enough substance for 8-15 minutes, created in 2026, and no MCP basics video is on the @itaienthusiast long-form tab (checked 2026-12-16) | MCP from first principles: hosts, clients, servers and your first FastMCP tool | 2027-01-05 (proposed, Mayank to confirm) | Draft saved on Medium (unpublished), ready for Mayank |
+| MoultiModalRAG | No | Blog only for now. Only the PDF parsing stage is implemented (ingestion, retriever and generation files are empty), so there is no runnable end-to-end demo and not enough substance for an 8-15 minute video yet. Revisit once retrieval and generation exist | — | — | Draft saved on Medium (unpublished), ready for Mayank |
 
 ## Next in line after the focus repo
 
