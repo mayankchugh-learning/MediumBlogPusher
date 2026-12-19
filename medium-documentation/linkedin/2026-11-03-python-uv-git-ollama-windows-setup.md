@@ -3,7 +3,9 @@ title: "Setting up an AI engineering machine on Windows: the real errors"
 source_video: https://www.youtube.com/watch?v=k3xxTtS8KVM
 blog_draft: medium-documentation/blogs/2026-11-03-python-uv-git-ollama-windows-setup.md
 written: 2026-12-18
-status: waiting for Medium link
+status: ready to post on LinkedIn (Medium link added)
+medium_post: https://medium.com/@mayankchugh.jobathk/setting-up-an-ai-engineering-machine-on-windows-uv-path-errors-git-and-local-llama-3-1-724ec2248574
+medium_published: 2026-12-19
 ---
 
 Most of week one in AI engineering is not AI. It is "uv is not recognised" on a brand new Windows laptop.
