@@ -5,9 +5,11 @@ tags: [Python, Artificial Intelligence, Ollama, Windows, Generative Ai]
 youtube: https://www.youtube.com/watch?v=k3xxTtS8KVM
 video_date: 2026-11-03
 series: "AI Pioneers, Cohort 1, first live session"
-status: draft
+status: published
 medium_draft: https://medium.com/p/724ec2248574/edit
 medium_draft_saved: 2026-12-19
+medium_post: https://medium.com/@mayankchugh.jobathk/setting-up-an-ai-engineering-machine-on-windows-uv-path-errors-git-and-local-llama-3-1-724ec2248574
+medium_published: 2026-12-19
 preview_image: "Diagram 1: the end-to-end setup flow"
 ---
 
