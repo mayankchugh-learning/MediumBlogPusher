@@ -1,13 +1,13 @@
 # YouTube vs Medium — Content Gap List
 
 **Channel:** [@itaienthusiast](https://www.youtube.com/@itaienthusiast)
-**Reviewed:** 2026-12-18 — 97 long-form videos (Shorts and live streams not included) vs 25 published Medium posts
+**Reviewed:** 2026-12-19 — 98 long-form videos (Shorts and live streams not included) vs 26 published Medium posts
 **Method:** Title-based matching; "Partial" matches may not cover the full video. All tables are sorted by date, newest first.
 **Dates:** YouTube = publish date on the video page. Medium = "Published" date on the story (not the "Updated" date).
 
 ## Summary
 
-- 19 videos already have a matching Medium post (15 full, 4 partial).
+- 20 videos already have a matching Medium post (16 full, 4 partial).
 - 24 videos (published in 2026) have no blog yet.
 - 8 videos are excluded as non-blog material (listed at the end).
 - 46 older videos (before 2026) are skipped by policy and listed in Section 4.
@@ -17,6 +17,7 @@
 
 | Medium published | Medium post | Matching video | YouTube published | Match | Created | Reviewed | Updated | Finalising |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-19 | [Setting Up an AI Engineering Machine on Windows: uv, PATH Errors, Git and Local Llama 3.1](https://medium.com/@mayankchugh.jobathk/setting-up-an-ai-engineering-machine-on-windows-uv-path-errors-git-and-local-llama-3-1-724ec2248574) | [Python, uv, Git & Ollama on Windows — Complete AI Setup (Hinglish)](https://www.youtube.com/watch?v=k3xxTtS8KVM) | 2026-11-03 | Full | 2026-12-18 | 2026-12-18 | 2026-12-18 | 2026-12-18 |
 | 2026-12-17 | [Five Chunking Strategies for RAG, and the Pipeline I Built to Test Them](https://medium.com/@mayankchugh.jobathk/five-chunking-strategies-for-rag-and-the-pipeline-i-built-to-test-them-980cb459193e) | [RAG Explained: 5 Chunking Strategies + Build a RAG Pipeline (Week 5)](https://www.youtube.com/watch?v=i_ePwtObIOk) | 2026-11-10 | Full | 2026-12-17 | 2026-12-17 | 2026-12-17 | 2026-12-17 |
 | 2026-12-16 | [Self-Query Retrieval in LangChain: When RAG Gives the Wrong Answer Without an Error](https://medium.com/@mayankchugh.jobathk/self-query-retrieval-in-langchain-when-rag-gives-the-wrong-answer-without-an-error-00d0f2aa87ef) | [Self-Query Retrieval in LangChain — LLM Metadata Filters (Ep 6)](https://www.youtube.com/watch?v=Diw3eKOLEzg) | 2026-11-13 | Full | 2026-12-16 | 2026-12-16 | 2026-12-16 | 2026-12-16 |
 | 2026-12-16 | [I Tampered with the Database. The Audit Trail Caught Me: Inside Vetter AI, Code to Live Demo](https://medium.com/@mayankchugh.jobathk/i-tampered-with-the-database-the-audit-trail-caught-me-inside-vetter-ai-code-to-live-demo-1c7c5ca6f558) | [Vetter AI Ep 2: GitHub, Cursor Code Tour, Run Locally & Live Demo (AI Agents + RAG)](https://www.youtube.com/watch?v=XSeggGH0b1A) | 2026-12-15 | Full | 2026-12-15 | 2026-12-15 | 2026-12-15 | 2026-12-15 |
@@ -55,7 +56,7 @@ Tracking columns: enter the date each stage is done (YYYY-MM-DD). **Created** = 
 
 | # | YouTube published | Video | Category | Priority | Blog status | Created | Reviewed | Updated | Finalising |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-11-03 | [Python, uv, Git & Ollama on Windows — Complete AI Setup (Hinglish)](https://www.youtube.com/watch?v=k3xxTtS8KVM) | Python & setup | P2 | Ready to publish — [draft](blogs/2026-11-03-python-uv-git-ollama-windows-setup.md) · [LinkedIn](linkedin/2026-11-03-python-uv-git-ollama-windows-setup.md) · [Medium draft](https://medium.com/p/724ec2248574/edit) | 2026-12-18 | 2026-12-18 | 2026-12-18 | 2026-12-18 |
+| 1 | 2026-12-19 | [RAG vs Fine-Tuning vs Long Context: How to Choose the Right AI Architecture](https://www.youtube.com/watch?v=cDI2iEXYf4M) | Advanced RAG | P1 | Ready to publish — [draft](blogs/2026-12-19-rag-vs-fine-tuning-vs-long-context.md) · [LinkedIn](linkedin/2026-12-19-rag-vs-fine-tuning-vs-long-context.md) · [Medium draft](https://medium.com/p/a9d5a336da4d/edit) | 2026-12-19 | 2026-12-19 | 2026-12-19 | 2026-12-19 |
 | 2 | 2026-10-28 | [My RAG Compressor Deleted the Answer — Contextual Compression (Ep 6)](https://www.youtube.com/watch?v=Emvui2Haykc) | Advanced RAG | P1 | To do |  |  |  |  |
 | 3 | 2026-10-22 | [LangChain & Ollama: Memory Chatbot + Multi-LLM Apps (AI Pioneers)](https://www.youtube.com/watch?v=Efr4hKoMeq0) | AI Pioneers | P1 | To do |  |  |  |  |
 | 4 | 2026-10-19 | [Microsoft Fabric Explained: OneLake, Lakehouse, Pipelines & Live Demo](https://www.youtube.com/watch?v=RZoOsxu1tfQ) | Fabric / Azure | P1 | To do |  |  |  |  |
