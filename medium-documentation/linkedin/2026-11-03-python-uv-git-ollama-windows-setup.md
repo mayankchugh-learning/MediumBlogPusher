@@ -22,7 +22,7 @@ The honest lesson: half the errors looked like config puzzles and were not. "Pyt
 
 If you are moving into AI engineering from another IT role, expect this stage. Fixing it is part of the skill.
 
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/setting-up-an-ai-engineering-machine-on-windows-uv-path-errors-git-and-local-llama-3-1-724ec2248574
 🎥 Full session: https://www.youtube.com/watch?v=k3xxTtS8KVM
 
 Which setup step cost you the most time?
