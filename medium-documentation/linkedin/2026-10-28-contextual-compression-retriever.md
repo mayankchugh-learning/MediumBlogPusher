@@ -3,7 +3,10 @@ title: "My RAG compressor deleted the answer, and nothing raised an error"
 source_video: https://www.youtube.com/watch?v=Emvui2Haykc
 blog_draft: medium-documentation/blogs/2026-10-28-contextual-compression-retriever.md
 written: 2026-12-21
-status: waiting for Medium link
+status: posted on LinkedIn
+linkedin_posted: 2026-12-21
+medium_post: https://medium.com/@mayankchugh.jobathk/my-rag-compressor-deleted-the-answer-what-langchains-contextual-compression-really-removes-0c4168adab91
+medium_published: 2026-12-21
 ---
 
 One of my RAG compressors deleted the answer. No error, no warning.
