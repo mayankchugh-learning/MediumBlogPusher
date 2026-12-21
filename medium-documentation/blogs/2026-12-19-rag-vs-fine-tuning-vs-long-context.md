@@ -4,9 +4,11 @@ subtitle: "Missing knowledge, inconsistent behaviour or too much material? Each 
 tags: [Artificial Intelligence, Large Language Models, Generative Ai, Software Architecture, Machine Learning]
 youtube: https://www.youtube.com/watch?v=cDI2iEXYf4M
 video_date: 2026-12-19
-status: draft
+status: published
 medium_draft: https://medium.com/p/a9d5a336da4d/edit
 medium_draft_saved: 2026-12-19
+medium_post: https://medium.com/@mayankchugh.jobathk/dont-fine-tune-yet-rag-vs-fine-tuning-vs-long-context-and-the-five-questions-i-ask-first-a9d5a336da4d
+medium_published: 2026-12-20
 preview_image: "TODO: add the 'start from the problem' diagram"
 ---
 
