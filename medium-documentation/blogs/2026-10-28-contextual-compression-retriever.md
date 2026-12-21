@@ -5,9 +5,11 @@ tags: [Artificial Intelligence, Large Language Models, Langchain, Rag, Machine L
 youtube: https://www.youtube.com/watch?v=Emvui2Haykc
 video_date: 2026-10-28
 series: "Advanced RAG series, 2026 edition, Episode 6"
-status: draft
+status: published
 medium_draft: https://medium.com/p/0c4168adab91/edit
 medium_draft_saved: 2026-12-21
+medium_post: https://medium.com/@mayankchugh.jobathk/my-rag-compressor-deleted-the-answer-what-langchains-contextual-compression-really-removes-0c4168adab91
+medium_published: 2026-12-21
 preview_image: "TODO: add the 'where the compressor plugs in' diagram"
 ---
 
