@@ -57,7 +57,7 @@ Tracking columns: enter the date each stage is done (YYYY-MM-DD). **Created** = 
 
 | # | YouTube published | Video | Category | Priority | Blog status | Created | Reviewed | Updated | Finalising |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-10-28 | [My RAG Compressor Deleted the Answer — Contextual Compression (Ep 6)](https://www.youtube.com/watch?v=Emvui2Haykc) | Advanced RAG | P1 | To do |  |  |  |  |
+| 1 | 2026-10-28 | [My RAG Compressor Deleted the Answer — Contextual Compression (Ep 6)](https://www.youtube.com/watch?v=Emvui2Haykc) | Advanced RAG | P1 | Ready to publish — [draft](blogs/2026-10-28-contextual-compression-retriever.md) · [LinkedIn](linkedin/2026-10-28-contextual-compression-retriever.md) · [Medium draft](https://medium.com/p/0c4168adab91/edit) | 2026-12-21 | 2026-12-21 | 2026-12-21 | 2026-12-21 |
 | 2 | 2026-10-22 | [LangChain & Ollama: Memory Chatbot + Multi-LLM Apps (AI Pioneers)](https://www.youtube.com/watch?v=Efr4hKoMeq0) | AI Pioneers | P1 | To do |  |  |  |  |
 | 3 | 2026-10-19 | [Microsoft Fabric Explained: OneLake, Lakehouse, Pipelines & Live Demo](https://www.youtube.com/watch?v=RZoOsxu1tfQ) | Fabric / Azure | P1 | To do |  |  |  |  |
 | 4 | 2026-10-15 | [FlashRank Reranking for RAG: 11ms on CPU, No GPU](https://www.youtube.com/watch?v=31Qwp8xvY_s) | Advanced RAG | P1 | To do |  |  |  |  |
