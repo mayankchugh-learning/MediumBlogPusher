@@ -19,7 +19,8 @@ The honest trade-off: LLM-based compressors are only as good as the model behind
 
 My new habit: flag any query where compression returns nothing, and print your similarity scores before you pick a threshold.
 
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/my-rag-compressor-deleted-the-answer-what-langchains-contextual-compression-really-removes-0c4168adab91
+
 🎥 Full session: https://www.youtube.com/watch?v=Emvui2Haykc
 
 #RAG #LangChain #GenAI #LLM #AIEngineering
