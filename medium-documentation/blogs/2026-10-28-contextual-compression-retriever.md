@@ -6,6 +6,8 @@ youtube: https://www.youtube.com/watch?v=Emvui2Haykc
 video_date: 2026-10-28
 series: "Advanced RAG series, 2026 edition, Episode 6"
 status: draft
+medium_draft: https://medium.com/p/0c4168adab91/edit
+medium_draft_saved: 2026-12-21
 preview_image: "TODO: add the 'where the compressor plugs in' diagram"
 ---
 
