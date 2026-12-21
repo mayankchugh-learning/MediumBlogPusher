@@ -3,7 +3,9 @@ title: "RAG, fine-tuning or long context? Ask what the model is getting wrong"
 source_video: https://www.youtube.com/watch?v=cDI2iEXYf4M
 blog_draft: medium-documentation/blogs/2026-12-19-rag-vs-fine-tuning-vs-long-context.md
 written: 2026-12-19
-status: waiting for Medium link
+status: ready to post on LinkedIn (Medium link added)
+medium_post: https://medium.com/@mayankchugh.jobathk/dont-fine-tune-yet-rag-vs-fine-tuning-vs-long-context-and-the-five-questions-i-ask-first-a9d5a336da4d
+medium_published: 2026-12-20
 ---
 
 "Our AI doesn't know our company information. Let's fine-tune a model."
@@ -21,7 +23,7 @@ The honest trade-off: long context is the quickest prototype, but if each questi
 
 Before you pick a technology, ask one question: what exactly is the model getting wrong?
 
-📝 Written walkthrough: [Medium link — add after publishing]
+📝 Written walkthrough: https://medium.com/@mayankchugh.jobathk/dont-fine-tune-yet-rag-vs-fine-tuning-vs-long-context-and-the-five-questions-i-ask-first-a9d5a336da4d
 🎥 Full session: https://www.youtube.com/watch?v=cDI2iEXYf4M
 
 #RAG #FineTuning #LLM #AIArchitecture #GenerativeAI
