@@ -1,14 +1,14 @@
 # YouTube vs Medium — Content Gap List
 
 **Channel:** [@itaienthusiast](https://www.youtube.com/@itaienthusiast)
-**Reviewed:** 2026-12-21 — 98 long-form videos (Shorts and live streams not included) vs 27 published Medium posts
+**Reviewed:** 2026-12-21 — 98 long-form videos (Shorts and live streams not included) vs 28 published Medium posts
 **Method:** Title-based matching; "Partial" matches may not cover the full video. All tables are sorted by date, newest first.
 **Dates:** YouTube = publish date on the video page. Medium = "Published" date on the story (not the "Updated" date).
 
 ## Summary
 
-- 21 videos already have a matching Medium post (17 full, 4 partial).
-- 23 videos (published in 2026) have no blog yet.
+- 22 videos already have a matching Medium post (18 full, 4 partial).
+- 22 videos (published in 2026) have no blog yet.
 - 8 videos are excluded as non-blog material (listed at the end).
 - 46 older videos (before 2026) are skipped by policy and listed in Section 4.
 - 6 Medium posts have no matching video.
@@ -17,6 +17,7 @@
 
 | Medium published | Medium post | Matching video | YouTube published | Match | Created | Reviewed | Updated | Finalising |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-21 | [My RAG Compressor Deleted the Answer: What LangChain’s Contextual Compression Really Removes](https://medium.com/@mayankchugh.jobathk/my-rag-compressor-deleted-the-answer-what-langchains-contextual-compression-really-removes-0c4168adab91) | [My RAG Compressor Deleted the Answer — Contextual Compression (Ep 6)](https://www.youtube.com/watch?v=Emvui2Haykc) | 2026-10-28 | Full | 2026-12-21 | 2026-12-21 | 2026-12-21 | 2026-12-21 |
 | 2026-12-20 | [Don’t Fine-Tune Yet: RAG vs Fine-Tuning vs Long Context, and the Five Questions I Ask First](https://medium.com/@mayankchugh.jobathk/dont-fine-tune-yet-rag-vs-fine-tuning-vs-long-context-and-the-five-questions-i-ask-first-a9d5a336da4d) | [RAG vs Fine-Tuning vs Long Context: How to Choose the Right AI Architecture](https://www.youtube.com/watch?v=cDI2iEXYf4M) | 2026-12-19 | Full | 2026-12-19 | 2026-12-19 | 2026-12-19 | 2026-12-19 |
 | 2026-12-19 | [Setting Up an AI Engineering Machine on Windows: uv, PATH Errors, Git and Local Llama 3.1](https://medium.com/@mayankchugh.jobathk/setting-up-an-ai-engineering-machine-on-windows-uv-path-errors-git-and-local-llama-3-1-724ec2248574) | [Python, uv, Git & Ollama on Windows — Complete AI Setup (Hinglish)](https://www.youtube.com/watch?v=k3xxTtS8KVM) | 2026-11-03 | Full | 2026-12-18 | 2026-12-18 | 2026-12-18 | 2026-12-18 |
 | 2026-12-17 | [Five Chunking Strategies for RAG, and the Pipeline I Built to Test Them](https://medium.com/@mayankchugh.jobathk/five-chunking-strategies-for-rag-and-the-pipeline-i-built-to-test-them-980cb459193e) | [RAG Explained: 5 Chunking Strategies + Build a RAG Pipeline (Week 5)](https://www.youtube.com/watch?v=i_ePwtObIOk) | 2026-11-10 | Full | 2026-12-17 | 2026-12-17 | 2026-12-17 | 2026-12-17 |
@@ -57,29 +58,28 @@ Tracking columns: enter the date each stage is done (YYYY-MM-DD). **Created** = 
 
 | # | YouTube published | Video | Category | Priority | Blog status | Created | Reviewed | Updated | Finalising |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-10-28 | [My RAG Compressor Deleted the Answer — Contextual Compression (Ep 6)](https://www.youtube.com/watch?v=Emvui2Haykc) | Advanced RAG | P1 | Ready to publish — [draft](blogs/2026-10-28-contextual-compression-retriever.md) · [LinkedIn](linkedin/2026-10-28-contextual-compression-retriever.md) · [Medium draft](https://medium.com/p/0c4168adab91/edit) | 2026-12-21 | 2026-12-21 | 2026-12-21 | 2026-12-21 |
-| 2 | 2026-10-22 | [LangChain & Ollama: Memory Chatbot + Multi-LLM Apps (AI Pioneers)](https://www.youtube.com/watch?v=Efr4hKoMeq0) | AI Pioneers | P1 | To do |  |  |  |  |
-| 3 | 2026-10-19 | [Microsoft Fabric Explained: OneLake, Lakehouse, Pipelines & Live Demo](https://www.youtube.com/watch?v=RZoOsxu1tfQ) | Fabric / Azure | P1 | To do |  |  |  |  |
-| 4 | 2026-10-15 | [FlashRank Reranking for RAG: 11ms on CPU, No GPU](https://www.youtube.com/watch?v=31Qwp8xvY_s) | Advanced RAG | P1 | To do |  |  |  |  |
-| 5 | 2026-10-14 | [From Software Developer to AI Engineer](https://www.youtube.com/watch?v=2GSDnwWtEiY) | Career | P2 | To do |  |  |  |  |
-| 6 | 2026-09-15 | [RAG Fusion Explained: Reciprocal Rank Fusion (RRF) With Real Code](https://www.youtube.com/watch?v=BwgBU0CekFk) | Advanced RAG | P1 | To do |  |  |  |  |
-| 7 | 2026-09-07 | [Microsoft Foundry in Python: azure-ai-projects 2.x — The 1.x Trap](https://www.youtube.com/watch?v=igkRXAjZ20g) | Fabric / Azure | P1 | To do |  |  |  |  |
-| 8 | 2026-09-03 | [Fix "Lost in the Middle" with MergerRetriever & LongContextReorder](https://www.youtube.com/watch?v=w5cHGeLV-ro) | Advanced RAG | P1 | To do |  |  |  |  |
-| 9 | 2026-08-28 | [Build a Complete Self-Service Sales BI Solution with Microsoft Fabric](https://www.youtube.com/watch?v=xbiDNh5jing) | Fabric / Azure | P1 | To do |  |  |  |  |
-| 10 | 2026-07-10 | [Fine-Tune an LLM with Unsloth (LoRA + SFT + DPO on Colab)](https://www.youtube.com/watch?v=YHtjQjd981g) | LLM fine-tuning | P1 | To do |  |  |  |  |
-| 11 | 2026-06-30 | [Reranking in RAG From Scratch: BM25 + CrossEncoder + Cohere + Qwen3 + Jina AI](https://www.youtube.com/watch?v=XVZOQ6Fwz2c) | Advanced RAG | P1 | To do |  |  |  |  |
-| 12 | 2026-06-09 | [How IT Professionals Can Transition to AI in 2026 (written version of the webinar)](https://www.youtube.com/watch?v=rw3lotp9HW8) | Career | P2 | To do |  |  |  |  |
-| 13 | 2026-06-05 | [Hybrid Search RAG Pipeline From Scratch (LangChain + BM25 + ChromaDB)](https://www.youtube.com/watch?v=eNzsuWaOCEI) | Advanced RAG | P1 | To do |  |  |  |  |
-| 14 | 2026-05-31 | [FREE AI LinkedIn Post Generator (1 topic → LinkedIn, X, Facebook, Pinterest)](https://www.youtube.com/watch?v=PiPClWY6VgA) | LLM tools | P2 | To do |  |  |  |  |
-| 15 | 2026-05-06 | [RAG + Agentic AI Patterns Explained](https://www.youtube.com/watch?v=K8t8d3cO-bY) | Agents | P1 | To do |  |  |  |  |
-| 16 | 2026-05-05 | [Python Prework for Beginners](https://www.youtube.com/watch?v=enVmH1lu7Q8) | Python & setup | P2 | To do |  |  |  |  |
-| 17 | 2026-04-24 | [Build Multi-Document RAG System — Chat with PDFs](https://www.youtube.com/watch?v=1XndoFz9Y6A) | RAG | P1 | To do |  |  |  |  |
-| 18 | 2026-04-18 | [Python Data Types Made EASY (Lists, Tuples, Dicts)](https://www.youtube.com/watch?v=-XaSw0pxe2g) | Python & setup | P2 | To do |  |  |  |  |
-| 19 | 2026-04-15 | [Python Development Setup 2026: Cursor IDE, UV & GitHub](https://www.youtube.com/watch?v=jXx-EaHiqI0) | Python & setup | P2 | To do |  |  |  |  |
-| 20 | 2026-04-10 | [Full AI App System Design: RAG, GPT, 12 Languages](https://www.youtube.com/watch?v=4Ci0SH_iGyg) | RAG | P1 | To do |  |  |  |  |
-| 21 | 2026-04-04 | [AI Engineer Interview Questions Part 2: LangGraph vs LangChain, CrewAI, RAG](https://www.youtube.com/watch?v=mFoEkOme_zk) | Career | P2 | To do |  |  |  |  |
-| 22 | 2026-04-01 | [RAG Interview Question Explained](https://www.youtube.com/watch?v=ChiNMM4RZZ4) | Career | P2 | To do |  |  |  |  |
-| 23 | 2026-03-26 | [End-to-End RAG Architecture using Azure OpenAI & AI Search in Microsoft Fabric](https://www.youtube.com/watch?v=vkxPBlzrgGU) | Fabric / Azure | P1 | To do |  |  |  |  |
+| 1 | 2026-10-22 | [LangChain & Ollama: Memory Chatbot + Multi-LLM Apps (AI Pioneers)](https://www.youtube.com/watch?v=Efr4hKoMeq0) | AI Pioneers | P1 | To do |  |  |  |  |
+| 2 | 2026-10-19 | [Microsoft Fabric Explained: OneLake, Lakehouse, Pipelines & Live Demo](https://www.youtube.com/watch?v=RZoOsxu1tfQ) | Fabric / Azure | P1 | To do |  |  |  |  |
+| 3 | 2026-10-15 | [FlashRank Reranking for RAG: 11ms on CPU, No GPU](https://www.youtube.com/watch?v=31Qwp8xvY_s) | Advanced RAG | P1 | To do |  |  |  |  |
+| 4 | 2026-10-14 | [From Software Developer to AI Engineer](https://www.youtube.com/watch?v=2GSDnwWtEiY) | Career | P2 | To do |  |  |  |  |
+| 5 | 2026-09-15 | [RAG Fusion Explained: Reciprocal Rank Fusion (RRF) With Real Code](https://www.youtube.com/watch?v=BwgBU0CekFk) | Advanced RAG | P1 | To do |  |  |  |  |
+| 6 | 2026-09-07 | [Microsoft Foundry in Python: azure-ai-projects 2.x — The 1.x Trap](https://www.youtube.com/watch?v=igkRXAjZ20g) | Fabric / Azure | P1 | To do |  |  |  |  |
+| 7 | 2026-09-03 | [Fix "Lost in the Middle" with MergerRetriever & LongContextReorder](https://www.youtube.com/watch?v=w5cHGeLV-ro) | Advanced RAG | P1 | To do |  |  |  |  |
+| 8 | 2026-08-28 | [Build a Complete Self-Service Sales BI Solution with Microsoft Fabric](https://www.youtube.com/watch?v=xbiDNh5jing) | Fabric / Azure | P1 | To do |  |  |  |  |
+| 9 | 2026-07-10 | [Fine-Tune an LLM with Unsloth (LoRA + SFT + DPO on Colab)](https://www.youtube.com/watch?v=YHtjQjd981g) | LLM fine-tuning | P1 | To do |  |  |  |  |
+| 10 | 2026-06-30 | [Reranking in RAG From Scratch: BM25 + CrossEncoder + Cohere + Qwen3 + Jina AI](https://www.youtube.com/watch?v=XVZOQ6Fwz2c) | Advanced RAG | P1 | To do |  |  |  |  |
+| 11 | 2026-06-09 | [How IT Professionals Can Transition to AI in 2026 (written version of the webinar)](https://www.youtube.com/watch?v=rw3lotp9HW8) | Career | P2 | To do |  |  |  |  |
+| 12 | 2026-06-05 | [Hybrid Search RAG Pipeline From Scratch (LangChain + BM25 + ChromaDB)](https://www.youtube.com/watch?v=eNzsuWaOCEI) | Advanced RAG | P1 | To do |  |  |  |  |
+| 13 | 2026-05-31 | [FREE AI LinkedIn Post Generator (1 topic → LinkedIn, X, Facebook, Pinterest)](https://www.youtube.com/watch?v=PiPClWY6VgA) | LLM tools | P2 | To do |  |  |  |  |
+| 14 | 2026-05-06 | [RAG + Agentic AI Patterns Explained](https://www.youtube.com/watch?v=K8t8d3cO-bY) | Agents | P1 | To do |  |  |  |  |
+| 15 | 2026-05-05 | [Python Prework for Beginners](https://www.youtube.com/watch?v=enVmH1lu7Q8) | Python & setup | P2 | To do |  |  |  |  |
+| 16 | 2026-04-24 | [Build Multi-Document RAG System — Chat with PDFs](https://www.youtube.com/watch?v=1XndoFz9Y6A) | RAG | P1 | To do |  |  |  |  |
+| 17 | 2026-04-18 | [Python Data Types Made EASY (Lists, Tuples, Dicts)](https://www.youtube.com/watch?v=-XaSw0pxe2g) | Python & setup | P2 | To do |  |  |  |  |
+| 18 | 2026-04-15 | [Python Development Setup 2026: Cursor IDE, UV & GitHub](https://www.youtube.com/watch?v=jXx-EaHiqI0) | Python & setup | P2 | To do |  |  |  |  |
+| 19 | 2026-04-10 | [Full AI App System Design: RAG, GPT, 12 Languages](https://www.youtube.com/watch?v=4Ci0SH_iGyg) | RAG | P1 | To do |  |  |  |  |
+| 20 | 2026-04-04 | [AI Engineer Interview Questions Part 2: LangGraph vs LangChain, CrewAI, RAG](https://www.youtube.com/watch?v=mFoEkOme_zk) | Career | P2 | To do |  |  |  |  |
+| 21 | 2026-04-01 | [RAG Interview Question Explained](https://www.youtube.com/watch?v=ChiNMM4RZZ4) | Career | P2 | To do |  |  |  |  |
+| 22 | 2026-03-26 | [End-to-End RAG Architecture using Azure OpenAI & AI Search in Microsoft Fabric](https://www.youtube.com/watch?v=vkxPBlzrgGU) | Fabric / Azure | P1 | To do |  |  |  |  |
 
 Notes:
 - Gradio / HF (2024): suggest 2–3 roundup posts rather than one blog per video.
